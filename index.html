@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BIOHAZARD / RESIDENT EVIL — 완전 공략 가이드</title>
+<style>
+:root {
+  --bg: #080808;
+  --card: #111;
+  --section: #161616;
+  --red: #cc0000;
+  --red2: #ff3333;
+  --red3: #ff6666;
+  --text: #e2e2e2;
+  --dim: #888;
+  --border: #222;
+  --font: 'Segoe UI','Noto Sans KR',sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.7; }
+a { color: var(--red2); text-decoration: none; }
+a:hover { color: var(--red3); }
+
+/* ─── HERO ─── */
+.hero {
+  background: linear-gradient(160deg, #0a0000 0%, #1a0000 40%, #0a0505 100%);
+  border-bottom: 3px solid var(--red);
+  text-align: center;
+  padding: 70px 20px 50px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg, transparent, transparent 40px,
+    rgba(204,0,0,0.03) 40px, rgba(204,0,0,0.03) 41px
+  );
+}
+.hero-label {
+  font-size: 0.75em;
+  letter-spacing: 0.4em;
+  color: var(--red);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  opacity: 0.8;
+}
+.hero h1 {
+  font-size: clamp(2em, 5vw, 3.5em);
+  color: #fff;
+  letter-spacing: 0.08em;
+  text-shadow: 0 0 40px rgba(204,0,0,0.6), 0 2px 4px #000;
+  margin-bottom: 10px;
+}
+.hero h1 span { color: var(--red); }
+.hero-sub {
+  color: var(--dim);
+  font-size: 1em;
+  letter-spacing: 0.1em;
+  margin-bottom: 24px;
+}
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.stat-item { text-align: center; }
+.stat-num { font-size: 2em; color: var(--red); font-weight: 700; }
+.stat-label { font-size: 0.75em; color: var(--dim); letter-spacing: 0.1em; }
+
+/* ─── NAV TABS ─── */
+.tab-nav {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.tab-btn {
+  padding: 14px 24px;
+  background: none;
+  border: none;
+  color: var(--dim);
+  cursor: pointer;
+  font-size: 0.9em;
+  letter-spacing: 0.05em;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+  font-family: var(--font);
+}
+.tab-btn:hover { color: var(--text); }
+.tab-btn.active { color: var(--red2); border-bottom-color: var(--red); }
+
+/* ─── SECTIONS ─── */
+.tab-section { display: none; }
+.tab-section.active { display: block; }
+.section-header {
+  padding: 30px 20px 15px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.section-header h2 {
+  font-size: 1.3em;
+  color: var(--red);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-left: 4px solid var(--red);
+  padding-left: 12px;
+}
+.section-header p { color: var(--dim); font-size: 0.9em; margin-top: 6px; padding-left: 16px; }
+
+/* ─── GAME GRID ─── */
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+  padding: 10px 20px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.game-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--red);
+  border-radius: 2px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.game-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(204,0,0,0.15);
+}
+.card-img {
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3em;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  position: relative;
+  overflow: hidden;
+}
+.card-img::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 60%, var(--card));
+}
+.card-body { padding: 16px; flex: 1; display: flex; flex-direction: column; }
+.card-badges { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+.badge {
+  font-size: 0.7em;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+.badge-original { background: #1a0a00; color: #ff8833; border: 1px solid #331500; }
+.badge-remake { background: #00101a; color: #4488ff; border: 1px solid #001a33; }
+.badge-spinoff { background: #0a0a1a; color: #aa88ff; border: 1px solid #1a1a33; }
+.badge-year { background: #0a0000; color: var(--red); border: 1px solid #220000; }
+.card-title { font-size: 1em; font-weight: 700; margin-bottom: 6px; color: #fff; }
+.card-sub { font-size: 0.8em; color: var(--dim); margin-bottom: 6px; }
+.card-desc { font-size: 0.85em; color: #bbb; flex: 1; margin-bottom: 14px; line-height: 1.5; }
+.card-platforms { font-size: 0.75em; color: #555; margin-bottom: 14px; }
+.btn-guide {
+  display: block;
+  background: var(--red);
+  color: #fff;
+  text-align: center;
+  padding: 9px 16px;
+  border-radius: 2px;
+  font-size: 0.85em;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  transition: background 0.2s;
+}
+.btn-guide:hover { background: var(--red2); color: #fff; }
+
+/* ─── CARD GRADIENTS ─── */
+.c-re1  { background: linear-gradient(135deg, #1a0a00, #0a0000); color: #ff8833; }
+.c-re2  { background: linear-gradient(135deg, #001a1a, #000a0a); color: #44cccc; }
+.c-re3  { background: linear-gradient(135deg, #1a1a00, #0a0a00); color: #cccc00; }
+.c-cv   { background: linear-gradient(135deg, #0a001a, #000008); color: #8844ff; }
+.c-re4  { background: linear-gradient(135deg, #1a0a0a, #0a0000); color: #ff4444; }
+.c-re5  { background: linear-gradient(135deg, #0a1000, #000a00); color: #44ff88; }
+.c-re6  { background: linear-gradient(135deg, #0a0010, #000005); color: #8888ff; }
+.c-re7  { background: linear-gradient(135deg, #100a00, #050200); color: #ffaa44; }
+.c-re8  { background: linear-gradient(135deg, #0a0010, #030008); color: #cc88ff; }
+.c-rev1 { background: linear-gradient(135deg, #001010, #000808); color: #44aacc; }
+.c-rev2 { background: linear-gradient(135deg, #10000a, #050003); color: #ff44aa; }
+.c-rmk  { background: linear-gradient(135deg, #1a0a00, #080300); color: #ffaa66; }
+
+/* ─── SHARED RESOURCES ─── */
+.resources-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 18px;
+  padding: 10px 20px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.resource-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--red);
+  padding: 22px;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: background 0.2s;
+}
+.resource-card:hover { background: var(--section); }
+.resource-icon { font-size: 2em; }
+.resource-info h3 { font-size: 1em; color: #fff; margin-bottom: 4px; }
+.resource-info p { font-size: 0.82em; color: var(--dim); }
+
+/* ─── CHARACTER SECTION ─── */
+.char-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  padding: 10px 20px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.char-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.char-avatar {
+  width: 60px; height: 60px;
+  background: var(--section);
+  border: 2px solid var(--red);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5em;
+  margin-bottom: 4px;
+}
+.char-name { font-weight: 700; color: #fff; }
+.char-org { font-size: 0.78em; color: var(--red); }
+.char-games { font-size: 0.78em; color: var(--dim); }
+.char-desc { font-size: 0.85em; color: #bbb; line-height: 1.5; }
+
+/* ─── FOOTER ─── */
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #444;
+  border-top: 1px solid var(--border);
+  font-size: 0.82em;
+  letter-spacing: 0.05em;
+}
+footer span { color: var(--red); }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 600px) {
+  .hero-stats { gap: 20px; }
+  .tab-btn { padding: 12px 14px; font-size: 0.8em; }
+  .game-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ HERO ═══ -->
+<header class="hero">
+  <div class="hero-label">Capcom — 1996 ~ 2023</div>
+  <h1>BIOHAZARD <span>/</span> RESIDENT EVIL</h1>
+  <div class="hero-sub">完全 攻略 ガイド &nbsp;|&nbsp; 완전 공략 가이드</div>
+  <div class="hero-stats">
+    <div class="stat-item"><div class="stat-num">15</div><div class="stat-label">수록 작품</div></div>
+    <div class="stat-item"><div class="stat-num">4</div><div class="stat-label">리메이크</div></div>
+    <div class="stat-item"><div class="stat-num">20+</div><div class="stat-label">주요 캐릭터</div></div>
+    <div class="stat-item"><div class="stat-num">100+</div><div class="stat-label">퍼즐 & 보스</div></div>
+  </div>
+</header>
+
+<!-- ═══ TABS ═══ -->
+<nav class="tab-nav">
+  <button class="tab-btn active" onclick="showTab('original')">오리지널 시리즈</button>
+  <button class="tab-btn" onclick="showTab('remake')">리메이크</button>
+  <button class="tab-btn" onclick="showTab('spinoff')">외전·스핀오프</button>
+  <button class="tab-btn" onclick="showTab('characters')">캐릭터</button>
+  <button class="tab-btn" onclick="showTab('resources')">공유 자료</button>
+</nav>
+
+<!-- ═══ TAB: ORIGINAL ═══ -->
+<section id="tab-original" class="tab-section active">
+  <div class="section-header">
+    <h2>메인 넘버링 시리즈</h2>
+    <p>바이오하자드 본편 9작품 공략 — 엔딩 루트·퍼즐·무기·보스 완전 수록</p>
+  </div>
+  <div class="game-grid">
+
+    <div class="game-card">
+      <div class="card-img c-re1">RE<br>1</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-original">오리지널</span>
+          <span class="badge badge-year">1996</span>
+        </div>
+        <div class="card-title">바이오하자드</div>
+        <div class="card-sub">Biohazard / Resident Evil</div>
+        <div class="card-desc">스펜서 저택 사건. 크리스 레드필드·질 발렌타인 선택. 웨스커의 배신과 T-바이러스의 공포.</div>
+        <div class="card-platforms">PS · Saturn · PC</div>
+        <a href="games/RE1-1996/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-img c-re2">RE<br>2</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-original">오리지널</span>
+          <span class="badge badge-year">1998</span>
+        </div>
+        <div class="card-title">바이오하자드 2</div>
+        <div class="card-sub">Biohazard 2 / Resident Evil 2</div>
+        <div class="card-desc">라쿤 시티 전멸. 레온 S. 케네디·클레어 레드필드의 탈출 사투. 재핑 시스템.</div>
+        <div class="card-platforms">PS · PC · N64 · Dreamcast</div>
+        <a href="games/RE2-1998/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-img c-re3">RE<br>3</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-original">오리지널</span>
+          <span class="badge badge-year">1999</span>
+        </div>
+        <div class="card-title">바이오하자드 3: 네메시스</div>
+        <div class="card-sub">Biohazard 3: Last Escape</div>
+        <div class="card-desc">질 발렌타인과 네메시스의 추격전. 라쿤 시티 최후의 날. 분기 선택 시스템.</div>
+        <div class="card-platforms">PS · PC · Dreamcast</div>
+        <a href="games/RE3-Nemesis-1999/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-img c-cv">CV</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-original">오리지널</span>
+          <span class="badge badge-year">2000</span>
+        </div>
+        <div class="card-title">바이오하자드 코드: 베로니카</div>
+        <div class="card-sub">Code: Veronica</div>
+        <div class="card-desc">클레어·크리스 형제의 재회. 록포트 섬 → 남극. 알렉시아 애쉬포드의 T-베로니카.</div>
+        <div class="card-platforms">Dreamcast · PS2 · GameCube</div>
+        <a href="games/RE-Code-Veronica-2000/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-img c-re4">RE<br>4</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-original">오리지널</span>
+          <span class="badge badge-year">2005</span>
+        </div>
+        <div class="card-title">바이오하자드 4</div>
+        <div class="card-sub">Biohazard 4 / Resident Evil 4</div>
+        <div class="card-desc">레온의 대통령 딸 구출. 스페인 마을·성·섬. 상인 시스템, 무기 업그레이드. 시리즈 혁신작.</div>
+        <div class="card-platforms">GameCube · PS2 · Wii · PC</div>
+        <a href="games/RE4-2005/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-img c-re5">RE<br>5</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-original">오리지널</span>
+          <span class="badge badge-year">2009</span>
+        </div>
+        <div class="card-title">바이오하자드 5</div>
+        <div class="card-sub">Biohazard 5 / Resident Evil 5</div>
+        <div class="card-desc">크리스·쉐바의 협동 작전. 아프리카 마지니 소탕. 웨스커 최종 처치.</div>
+        <div class="card-platforms">PS3 · Xbox 360 · PC</div>
+        <a href="games/RE5-2009/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-img c-re6">RE<br>6</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-original">오리지널</span>
+          <span class="badge badge-year">2012</span>
+        </div>
+        <div class="card-title">바이오하자드 6</div>
+        <div class="card-sub">Biohazard 6 / Resident Evil 6</div>
+        <div class="card-desc">레온·크리스·제이크·에이다 4개 캠페인. C 바이러스 세계 테러. 크로스오버 스토리.</div>
+        <div class="card-platforms">PS3 · Xbox 360 · PC</div>
+        <a href="games/RE6-2012/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-img c-re7">RE<br>7</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-original">오리지널</span>
+          <span class="badge badge-year">2017</span>
+        </div>
+        <div class="card-title">바이오하자드 7: 레지던트 이블</div>
+        <div class="card-sub">Biohazard 7 / Resident Evil 7</div>
+        <div class="card-desc">에단 윈터스의 1인칭 공포. 베이커 농장. 에블린과 균류. PSVR 완전 대응.</div>
+        <div class="card-platforms">PS4 (VR) · Xbox One · PC</div>
+        <a href="games/RE7-Biohazard-2017/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-img c-re8">RE<br>8</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-original">오리지널</span>
+          <span class="badge badge-year">2021</span>
+        </div>
+        <div class="card-title">바이오하자드 빌리지</div>
+        <div class="card-sub">Biohazard Village / RE Village</div>
+        <div class="card-desc">에단의 딸 로즈마리 구출. 동유럽 마을과 4대 귀족. 더 공작 상인 시스템. 에탄의 희생.</div>
+        <div class="card-platforms">PS4/5 · Xbox Series · PC</div>
+        <a href="games/RE8-Village-2021/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ TAB: REMAKE ═══ -->
+<section id="tab-remake" class="tab-section">
+  <div class="section-header">
+    <h2>리메이크 시리즈</h2>
+    <p>최신 RE Engine으로 재탄생한 리메이크 4작품 — 원작 vs 리메이크 차이점 포함</p>
+  </div>
+  <div class="game-grid">
+
+    <div class="game-card">
+      <div class="card-img c-rmk">REmake<br>1</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-remake">리메이크</span>
+          <span class="badge badge-year">2002</span>
+        </div>
+        <div class="card-title">바이오하자드 (REmake)</div>
+        <div class="card-sub">Resident Evil REmake</div>
+        <div class="card-desc">GameCube 리메이크. 크림즌 헤드 시스템, 리사 트레버 추가. 시리즈 최고 공포감.</div>
+        <div class="card-platforms">GameCube · Wii · PC · PS4</div>
+        <a href="games/RE1-Remake-2002/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-img c-re2">RE:2</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-remake">리메이크</span>
+          <span class="badge badge-year">2019</span>
+        </div>
+        <div class="card-title">바이오하자드 RE:2</div>
+        <div class="card-sub">Resident Evil 2 Remake</div>
+        <div class="card-desc">RE Engine 완전 재구현. Mr. X 상시 추격. 레온/클레어 독립 시나리오.</div>
+        <div class="card-platforms">PS4 · Xbox One · PC</div>
+        <a href="games/RE2-Remake-2019/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-img c-re3">RE:3</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-remake">리메이크</span>
+          <span class="badge badge-year">2020</span>
+        </div>
+        <div class="card-title">바이오하자드 RE:3</div>
+        <div class="card-sub">Resident Evil 3 Remake</div>
+        <div class="card-desc">닷지 시스템 강화. 퍼펙트 닷지. 카를로스 파트 확장. 네메시스 역동적 형태 변화.</div>
+        <div class="card-platforms">PS4 · Xbox One · PC</div>
+        <a href="games/RE3-Remake-2020/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-img c-re4">RE:4</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-remake">리메이크</span>
+          <span class="badge badge-year">2023</span>
+        </div>
+        <div class="card-title">바이오하자드 RE:4</div>
+        <div class="card-sub">Resident Evil 4 Remake</div>
+        <div class="card-desc">나이프 패리·스텔스 킬 추가. 애슐리 방어구. 크라우저 과거 심화. 세퍼레이트 웨이즈 DLC.</div>
+        <div class="card-platforms">PS4/5 · Xbox Series · PC</div>
+        <a href="games/RE4-Remake-2023/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ TAB: SPINOFF ═══ -->
+<section id="tab-spinoff" class="tab-section">
+  <div class="section-header">
+    <h2>외전 · 스핀오프 시리즈</h2>
+    <p>본편 세계관을 확장하는 외전 시리즈 공략</p>
+  </div>
+  <div class="game-grid">
+
+    <div class="game-card">
+      <div class="card-img c-rev1">Rev.<br>1</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-spinoff">외전</span>
+          <span class="badge badge-year">2012</span>
+        </div>
+        <div class="card-title">바이오하자드 리벨레이션스</div>
+        <div class="card-sub">Resident Evil Revelations</div>
+        <div class="card-desc">퀸 제노비아 크루즈선. 질·크리스. T-Abyss 바이러스. 에피소드 형식. 제네시스 스캐너.</div>
+        <div class="card-platforms">3DS · PS3 · Xbox 360 · PC</div>
+        <a href="games/RE-Revelations-2012/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <div class="card-img c-rev2">Rev.<br>2</div>
+      <div class="card-body">
+        <div class="card-badges">
+          <span class="badge badge-spinoff">외전</span>
+          <span class="badge badge-year">2015</span>
+        </div>
+        <div class="card-title">바이오하자드 리벨레이션스 2</div>
+        <div class="card-sub">Resident Evil Revelations 2</div>
+        <div class="card-desc">클레어+모이라 / 배리+나탈리아. 이중 캐릭터 시스템. 엔딩 분기. 알렉스 웨스커 등장.</div>
+        <div class="card-platforms">PS3/4 · Xbox 360/One · PC</div>
+        <a href="games/RE-Revelations2-2015/index.html" class="btn-guide">▶ 공략 보기</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ TAB: CHARACTERS ═══ -->
+<section id="tab-characters" class="tab-section">
+  <div class="section-header">
+    <h2>주요 캐릭터</h2>
+    <p>시리즈 주인공·빌런·조연 프로필 — 등장 작품 일람 포함</p>
+  </div>
+  <div class="char-grid">
+
+    <div class="char-card">
+      <div class="char-avatar">🎖️</div>
+      <div class="char-name">크리스 레드필드</div>
+      <div class="char-org">S.T.A.R.S. → BSAA</div>
+      <div class="char-desc">시리즈 최장기 주인공. RE1 스펜서 저택부터 RE8 미란다까지 활약. RE5에서 웨스커를 최종 처치.</div>
+      <div class="char-games">RE1 · REmake · CV · RE5 · RE6 · Rev · RE7↗ · RE8↗</div>
+    </div>
+
+    <div class="char-card">
+      <div class="char-avatar">💜</div>
+      <div class="char-name">질 발렌타인</div>
+      <div class="char-org">S.T.A.R.S. → BSAA</div>
+      <div class="char-desc">최고의 생존 능력. 락픽 보유. 네메시스에게 끝까지 쫓기는 운명. RE5에서 세뇌 해방.</div>
+      <div class="char-games">RE1 · REmake · RE3 · RE3R · RE5 · Rev1</div>
+    </div>
+
+    <div class="char-card">
+      <div class="char-avatar">👮</div>
+      <div class="char-name">레온 S. 케네디</div>
+      <div class="char-org">라쿤 PD → 미국 정부 요원</div>
+      <div class="char-desc">경찰 첫날 라쿤 시티 사건. 성장해 RE4에서 최강 요원으로. 에이다 웡과 복잡한 관계.</div>
+      <div class="char-games">RE2 · RE2R · RE4 · RE4R · RE6</div>
+    </div>
+
+    <div class="char-card">
+      <div class="char-avatar">🏍️</div>
+      <div class="char-name">클레어 레드필드</div>
+      <div class="char-org">민간인 → TerraSave</div>
+      <div class="char-desc">크리스의 여동생. 쉐리·스티브를 보호하는 강한 모성. 오토바이 라이더.</div>
+      <div class="char-games">RE2 · RE2R · CV · Rev2</div>
+    </div>
+
+    <div class="char-card">
+      <div class="char-avatar">🏠</div>
+      <div class="char-name">에단 윈터스</div>
+      <div class="char-org">민간인</div>
+      <div class="char-desc">일반인에서 극한 전사로. 균류 감염으로 재생 능력 보유. 딸 로즈마리를 위해 희생.</div>
+      <div class="char-games">RE7 · RE8</div>
+    </div>
+
+    <div class="char-card">
+      <div class="char-avatar">😎</div>
+      <div class="char-name">에이다 웡</div>
+      <div class="char-org">불명 → 독립 요원</div>
+      <div class="char-desc">빨간 드레스의 신비 요원. 레온과 복잡한 감정 관계. 항상 자신의 목적이 있다.</div>
+      <div class="char-games">RE2 · RE2R · RE4 · RE4R · RE6</div>
+    </div>
+
+    <div class="char-card">
+      <div class="char-avatar">🕶️</div>
+      <div class="char-name">알버트 웨스커</div>
+      <div class="char-org">S.T.A.R.S. 대장 → 독립</div>
+      <div class="char-desc">시리즈 최대 빌런. 초인적 능력. 우로보로스 계획. RE5 크리스에게 최후.</div>
+      <div class="char-games">RE1 · REmake · CV · RE5 · DLC</div>
+    </div>
+
+    <div class="char-card">
+      <div class="char-avatar">🧟</div>
+      <div class="char-name">네메시스 (N-T Type)</div>
+      <div class="char-org">엄브렐러 유럽</div>
+      <div class="char-desc">"S.T.A.R.S...!!!" 지능 있는 추격자 타이런트. 로켓 런처 장착. 질의 숙명적 적.</div>
+      <div class="char-games">RE3 · RE3R</div>
+    </div>
+
+    <div class="char-card">
+      <div class="char-avatar">🍄</div>
+      <div class="char-name">에블린 (E-001)</div>
+      <div class="char-org">Connections (비밀 조직)</div>
+      <div class="char-desc">어린 소녀 외형의 균류 바이오 병기. 베이커 가 전원 지배. 에단에게 최후.</div>
+      <div class="char-games">RE7</div>
+    </div>
+
+    <div class="char-card">
+      <div class="char-avatar">🦋</div>
+      <div class="char-name">미란다 어머니</div>
+      <div class="char-org">마을 지배자</div>
+      <div class="char-desc">카두 균류 지배자. 죽은 딸 에바 부활이 목적. RE8 최종 보스. 크리스에게 처치.</div>
+      <div class="char-games">RE8</div>
+    </div>
+
+    <div class="char-card">
+      <div class="char-avatar">🧬</div>
+      <div class="char-name">윌리엄 버킨</div>
+      <div class="char-org">엄브렐러 연구원</div>
+      <div class="char-desc">G-바이러스 개발자. 딸 쉐리를 지키려는 집착. 자신이 G-바이러스로 변이.</div>
+      <div class="char-games">RE2 · RE2R</div>
+    </div>
+
+    <div class="char-card">
+      <div class="char-avatar">🔫</div>
+      <div class="char-name">배리 버튼</div>
+      <div class="char-org">S.T.A.R.S. 알파팀</div>
+      <div class="char-desc">357 매그넘의 남자. 가족 인질 협박으로 이중 행동. 딸 모이라 구출. 유명 대사 다수.</div>
+      <div class="char-games">RE1 · REmake · Rev2</div>
+    </div>
+
+  </div>
+  <div style="text-align:center; padding: 20px 20px 40px;">
+    <a href="shared/all-characters.html" class="btn-guide" style="display:inline-block; padding:12px 30px;">
+      ▶ 전체 캐릭터 상세 보기
+    </a>
+  </div>
+</section>
+
+<!-- ═══ TAB: RESOURCES ═══ -->
+<section id="tab-resources" class="tab-section">
+  <div class="section-header">
+    <h2>공유 자료</h2>
+    <p>시리즈 전체를 아우르는 세계관·연표·캐릭터 정보</p>
+  </div>
+  <div class="resources-grid">
+
+    <a href="shared/timeline.html" class="resource-card" style="color:inherit;">
+      <div class="resource-icon">📅</div>
+      <div class="resource-info">
+        <h3>시리즈 세계관 연표</h3>
+        <p>1960년대 프로젠이토 바이러스 발견부터 RE8 빌리지까지<br>완전 타임라인 + 바이러스 계통도 + 주요 조직 일람</p>
+      </div>
+    </a>
+
+    <a href="shared/all-characters.html" class="resource-card" style="color:inherit;">
+      <div class="resource-icon">👥</div>
+      <div class="resource-info">
+        <h3>주요 캐릭터 총정리</h3>
+        <p>주인공·빌런·조연 전원 프로필<br>등장 작품 일람표 + 성장 스토리</p>
+      </div>
+    </a>
+
+    <div class="resource-card">
+      <div class="resource-icon">🦠</div>
+      <div class="resource-info">
+        <h3>바이러스 계통도</h3>
+        <p>T-바이러스 → G → 우로보로스 → C → 카두<br>각 바이러스의 특성과 변이 과정</p>
+      </div>
+    </div>
+
+    <div class="resource-card">
+      <div class="resource-icon">🏢</div>
+      <div class="resource-info">
+        <h3>엄브렐러 코퍼레이션</h3>
+        <p>1978 창립 ~ 2003 파산까지<br>엄브렐러의 역사와 비밀 프로젝트</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <p>BIOHAZARD / RESIDENT EVIL 완전 공략 가이드 &nbsp;|&nbsp; <span>©</span> Capcom Co., Ltd.</p>
+  <p style="margin-top:6px; font-size:0.85em;">비공식 팬 공략 가이드 — 게임 내 정보 기반으로 작성</p>
+</footer>
+
+<script>
+function showTab(id) {
+  document.querySelectorAll('.tab-section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + id).classList.add('active');
+  event.currentTarget.classList.add('active');
+}
+</script>
+</body>
+</html>

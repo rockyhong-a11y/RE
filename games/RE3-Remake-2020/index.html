@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바이오하자드 RE:3 (2020) 공략</title>
+<style>
+:root{--bg:#080808;--card:#111;--sec:#161616;--red:#cc0000;--red2:#ff3333;--red3:#ff6666;--text:#e2e2e2;--dim:#888;--brd:#222;--font:'Segoe UI','Noto Sans KR',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.7}
+a{color:var(--red2);text-decoration:none}a:hover{color:var(--red3)}
+.topbar{background:#0d0d0d;border-bottom:1px solid var(--brd);padding:0 20px;height:49px;display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:100}
+.topbar a{color:var(--dim);font-size:13px}.topbar span{color:var(--brd)}
+.hero{background:linear-gradient(135deg,#000a0a 0%,#0a1a1a 40%,#050d0d 100%);border-bottom:2px solid var(--red);padding:36px 28px 28px}
+.hero h1{font-size:2rem;color:#fff;text-shadow:0 0 20px rgba(204,0,0,.6)}
+.hero h1 span{color:var(--red2)}
+.hero-meta{display:flex;gap:18px;margin-top:12px;flex-wrap:wrap}
+.badge{background:var(--sec);border:1px solid var(--brd);border-radius:4px;padding:4px 12px;font-size:12px;color:var(--dim)}
+.badge b{color:var(--text)}
+.layout{display:grid;grid-template-columns:230px 1fr;max-width:1250px;margin:0 auto}
+.sidebar{background:var(--card);border-right:1px solid var(--brd);position:sticky;top:49px;height:calc(100vh - 49px);overflow-y:auto}
+.sidebar ul{list-style:none;padding:14px 0}
+.sidebar li a{display:block;padding:7px 18px;color:var(--dim);font-size:13px;border-left:3px solid transparent;transition:.2s}
+.sidebar li a:hover,.sidebar li a.active{color:var(--red2);border-left-color:var(--red);background:rgba(204,0,0,.07)}
+.sidebar .sec-label{padding:12px 18px 4px;font-size:11px;color:#555;text-transform:uppercase;letter-spacing:.08em}
+.content{padding:32px 36px;max-width:900px}
+h2{color:var(--red2);font-size:1.3rem;border-bottom:1px solid var(--brd);padding-bottom:8px;margin:32px 0 16px}
+h2:first-child{margin-top:0}
+h3{color:var(--red3);font-size:1.05rem;margin:20px 0 10px}
+p{margin-bottom:12px;color:#ccc}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th{background:var(--red);color:#fff;padding:9px 12px;text-align:left}
+td{padding:8px 12px;border-bottom:1px solid var(--brd)}
+tr:hover td{background:rgba(255,255,255,.03)}
+.img-box{background:var(--sec);border:1px dashed #333;border-radius:6px;padding:24px;text-align:center;color:#555;margin:14px 0;font-size:13px}
+.tip{background:#0a1a0a;border-left:4px solid #2a7a2a;padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.warn{background:#1a0a0a;border-left:4px solid var(--red);padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.boss{background:var(--sec);border-left:4px solid var(--red);padding:16px;margin:14px 0;border-radius:0 6px 6px 0}
+.boss h4{color:var(--red2);margin-bottom:8px}
+ul.steps{margin-left:20px;margin-bottom:12px}
+ul.steps li{margin-bottom:5px;color:#ccc}
+.dodge-box{background:#0a0a1a;border:1px solid #224;border-radius:8px;padding:16px;margin:14px 0}
+.dodge-box h4{color:#6699ff;margin-bottom:8px}
+</style>
+</head>
+<body>
+<nav class="topbar">
+  <a href="../../index.html">🏠 홈</a><span>/</span>
+  <a href="../../index.html#remake">리메이크</a><span>/</span>
+  <span style="color:var(--text)">RE:3 (2020)</span>
+</nav>
+<div class="hero">
+  <h1>바이오하자드 <span>RE:3</span></h1>
+  <div class="hero-meta">
+    <span class="badge"><b>출시</b> 2020년 4월</span>
+    <span class="badge"><b>플랫폼</b> PS4·Xbox One·PC</span>
+    <span class="badge"><b>시점</b> 3인칭 TPS</span>
+    <span class="badge"><b>난이도</b> ★★☆☆☆</span>
+    <span class="badge"><b>클리어</b> 약 5~7시간</span>
+  </div>
+</div>
+<div class="layout">
+  <nav class="sidebar">
+    <ul>
+      <li><span class="sec-label">개요</span></li>
+      <li><a href="#overview">게임 소개</a></li>
+      <li><a href="#system">시스템 설명</a></li>
+      <li><span class="sec-label">공략</span></li>
+      <li><a href="#ch1">라쿤시티 (Act 1)</a></li>
+      <li><a href="#ch2">하수도 · 공장 (Act 2)</a></li>
+      <li><a href="#ch3">병원 (Act 3)</a></li>
+      <li><a href="#ch4">라쿤시티 귀환 (Act 4)</a></li>
+      <li><span class="sec-label">보스</span></li>
+      <li><a href="#bosses">네메시스 조우</a></li>
+      <li><span class="sec-label">아이템·무기</span></li>
+      <li><a href="#weapons">무기 목록</a></li>
+      <li><a href="#upgrades">부품 업그레이드</a></li>
+      <li><a href="#items">중요 아이템</a></li>
+      <li><span class="sec-label">엔딩</span></li>
+      <li><a href="#endings">엔딩 정보</a></li>
+      <li><span class="sec-label">캐릭터</span></li>
+      <li><a href="#characters">등장인물</a></li>
+    </ul>
+  </nav>
+  <main class="content">
+    <h2 id="overview">게임 소개</h2>
+    <p>바이오하자드 3 NEMESIS의 리메이크. 라쿤시티 사태를 탈출하는 질 발렌타인과 카를로스 올리베이라의 이야기를 담고 있다. 오리지널의 분기 시스템은 삭제되었으며, 대신 쾌속 템포의 직선적 액션과 완벽한 회피(퍼펙트 도지) 시스템이 핵심이다.</p>
+    <div class="img-box">📷 [이미지: 라쿤시티 거리와 네메시스 첫 조우 장면]</div>
+
+    <h2 id="system">시스템 설명</h2>
+    <div class="dodge-box">
+      <h4>⚡ 퍼펙트 도지 (Perfect Dodge)</h4>
+      <p>적 공격 직전 타이밍에 회피하면 슬로모션이 발동되며 반격 창이 열린다. 이 창에서 총격 시 치명타 데미지. 게임의 핵심 전투 메커닉.</p>
+    </div>
+    <h3>발화 탄 조합</h3>
+    <p>발화 탄 재료(화약·산성 라운드 재료)를 조합해 커스텀 탄약 제작 가능. 여분 슬롯에서 조합 아이콘 선택.</p>
+    <h3>잠금 해제 부품</h3>
+    <p>게임 내 파란색 도전 과제(S+ 랭크, 제한시간 내 클리어 등)를 달성하면 상점에서 치트 아이템(무한 탄약, 저격소총 등)을 구매할 수 있다.</p>
+    <div class="tip">💡 네메시스는 오리지널과 달리 도망갈 수 없는 구간이 있다. 특정 아레나에서는 반드시 싸워야 한다.</div>
+
+    <h2 id="ch1">라쿤시티 (Act 1)</h2>
+    <h3>질의 아파트</h3>
+    <ul class="steps">
+      <li>게임 오프닝: 악몽 시퀀스 후 아파트에서 시작.</li>
+      <li>권총(G19)과 기본 물자 획득 후 탈출.</li>
+      <li>첫 번째 네메시스 조우 — 도망이 정답. 총격으로 잠시 멈출 수 있다.</li>
+    </ul>
+    <h3>시내 구역</h3>
+    <ul class="steps">
+      <li>파출소, 편의점, 지하철역을 탐색.</li>
+      <li><b>샷건 (M3)</b> 획득 — 지하철 역사 내.</li>
+      <li>카를로스와 합류 후 지하철 수리 임무.</li>
+    </ul>
+    <div class="img-box">📷 [이미지: 라쿤시티 다운타운 구역 지도]</div>
+    <h3>지하철 보스전</h3>
+    <div class="boss">
+      <h4>네메시스 1형태 (지하철)</h4>
+      <p>화염방사기로 무장한 네메시스. 화염 스프레이 공격 회피 후 반격. 빨간 배럴·가스통으로 집중 폭발 데미지 가능. 쓰러뜨리면 전기 코일 획득.</p>
+    </div>
+
+    <h2 id="ch2">하수도 · 공장 (Act 2)</h2>
+    <h3>카를로스 조종 구간</h3>
+    <ul class="steps">
+      <li>질이 부상당한 후 카를로스로 플레이.</li>
+      <li>라쿤시티 경찰서(RPD) 탐색 — RE:2와 동일 경찰서.</li>
+      <li>백신 재료 수집: 실험실에서 분석 키트 획득.</li>
+    </ul>
+    <div class="boss">
+      <h4>헌터 γ(감마) — 하수도</h4>
+      <p>물속에서 점프 공격. 샷건으로 공중 접근 차단. 엎드려 있을 때 집중 사격.</p>
+    </div>
+    <h3>공장 구역</h3>
+    <ul class="steps">
+      <li>질 복귀 후 바이오 화학 공장 침투.</li>
+      <li><b>그레네이드 런처</b> 획득 — 공장 저장고.</li>
+      <li>밸브 퍼즐로 증기 트랩 해제.</li>
+    </ul>
+
+    <h2 id="ch3">병원 (Act 3)</h2>
+    <h3>병원 탐색</h3>
+    <ul class="steps">
+      <li>백신 합성을 위해 라쿤시 병원 진입.</li>
+      <li>3가지 배양 시료 수집 — 각 병동 탐색.</li>
+      <li><b>저격 소총 (세미오토 라이플)</b> 획득 — 오피스 구역.</li>
+    </ul>
+    <div class="boss">
+      <h4>네메시스 2형태 (병원 옥상)</h4>
+      <p>촉수 형태로 진화. 탐지 범위가 매우 넓다. 저격으로 원거리 공격, 퍼펙트 도지로 회피. 전기 폭발 후 촉수가 노출되면 집중 사격.</p>
+    </div>
+    <h3>NEST 2 연구소</h3>
+    <ul class="steps">
+      <li>백신 합성 후 NEST 2 침투.</li>
+      <li>니콜라이와 대치.</li>
+      <li><b>차지 샷 (레일건)</b> 최종 보스전 전 입수.</li>
+    </ul>
+
+    <h2 id="ch4">라쿤시티 귀환 (Act 4)</h2>
+    <div class="boss">
+      <h4>네메시스 3형태 — 최종전</h4>
+      <p>완전 변이 형태. 거대 형태로 지면 진동·독액 공격. 제공된 레일건으로 약점(머리)을 노린다. 레일건 충전 후 한 방이 핵심 공략. 주변 빨간 배럴로 추가 데미지 가능.</p>
+    </div>
+    <div class="img-box">📷 [이미지: 네메시스 최종 형태 전투 아레나]</div>
+
+    <h2 id="bosses">네메시스 전체 조우 일람</h2>
+    <table>
+      <tr><th>조우 #</th><th>위치</th><th>전투 여부</th><th>공략 포인트</th></tr>
+      <tr><td>1차</td><td>시내 거리</td><td>도주 가능</td><td>빨간 통 폭발로 잠시 저지</td></tr>
+      <tr><td>2차</td><td>지하철</td><td>필수 전투</td><td>화염 범위 회피, 배럴 활용</td></tr>
+      <tr><td>3차</td><td>병원 옥상</td><td>필수 전투</td><td>저격 + 퍼펙트 도지</td></tr>
+      <tr><td>4차 (최종)</td><td>NEST 2 광장</td><td>필수 전투</td><td>레일건 충전 사격</td></tr>
+    </table>
+
+    <h2 id="weapons">무기 목록</h2>
+    <table>
+      <tr><th>무기</th><th>종류</th><th>획득 위치</th><th>특징</th></tr>
+      <tr><td>G19 (핸드건)</td><td>권총</td><td>게임 시작</td><td>기본 권총, 부품 업그레이드로 강화</td></tr>
+      <tr><td>M3 샷건</td><td>산탄총</td><td>지하철 역사</td><td>근거리 광역, 헌터·네메시스 효과적</td></tr>
+      <tr><td>그레네이드 런처</td><td>발사기</td><td>공장 저장고</td><td>화염·산성·섬광 탄 장전</td></tr>
+      <tr><td>카를로스 AR</td><td>돌격소총</td><td>카를로스 전용</td><td>연사 가능, 카를로스 구간에서만 사용</td></tr>
+      <tr><td>세미오토 라이플</td><td>저격</td><td>병원 오피스</td><td>원거리 정밀 타격</td></tr>
+      <tr><td>레일건</td><td>특수 무기</td><td>NEST 2 입구</td><td>최종 보스 전용, 충전 후 발사</td></tr>
+    </table>
+
+    <h2 id="upgrades">부품 업그레이드</h2>
+    <table>
+      <tr><th>무기</th><th>부품</th><th>효과</th><th>위치</th></tr>
+      <tr><td>G19</td><td>레드 도트 사이트</td><td>조준 정확도 향상</td><td>시내 파출소 잠금 금고</td></tr>
+      <tr><td>G19</td><td>경량 배럴</td><td>연사 속도 증가</td><td>시내 서쪽 골목</td></tr>
+      <tr><td>G19</td><td>확장 매거진</td><td>장탄 수 증가</td><td>공장 2층</td></tr>
+      <tr><td>M3</td><td>샷건 스톡</td><td>리코일 감소</td><td>하수도 창고</td></tr>
+      <tr><td>그레네이드 런처</td><td>확장 드럼</td><td>장탄 수 증가</td><td>병원 지하</td></tr>
+    </table>
+
+    <h2 id="items">중요 아이템</h2>
+    <table>
+      <tr><th>아이템</th><th>위치</th><th>용도</th></tr>
+      <tr><td>전기 코일</td><td>네메시스 1차전 후</td><td>지하철 부품 수리</td></tr>
+      <tr><td>배양 시료 A·B·C</td><td>병원 각 병동</td><td>백신 합성</td></tr>
+      <tr><td>파란 보석</td><td>시내 보석상</td><td>잠긴 서랍 장식품 교환</td></tr>
+      <tr><td>청색 퓨즈</td><td>공장 배전반</td><td>전력 공급 퍼즐</td></tr>
+      <tr><td>코인 세트</td><td>시내 여러 곳</td><td>자판기 잠금 해제</td></tr>
+    </table>
+
+    <h2 id="endings">엔딩 정보</h2>
+    <p>RE:3는 분기 없이 단일 엔딩. A 시나리오 클리어 시 질 발렌타인과 카를로스가 라쿤시티에서 탈출하고, 니콜라이의 배신이 밝혀진다. 이후 라쿤시티에 핵미사일이 투하되어 도시 전체가 소멸된다.</p>
+    <div class="tip">💡 S 랭크 달성 조건: 표준 난이도 2시간 이내, 9번 이하 저장, 의약품 3개 이하 사용. 상점에서 특수 무기를 해금할 수 있다.</div>
+
+    <h2 id="characters">등장인물</h2>
+    <table>
+      <tr><th>이름</th><th>역할</th><th>특이사항</th></tr>
+      <tr><td>질 발렌타인</td><td>주인공</td><td>S.T.A.R.S. 알파팀 생존자, 탈출이 목표</td></tr>
+      <tr><td>카를로스 올리베이라</td><td>조력자 / 서브 주인공</td><td>앰브렐라 용병 → 질 구원, 플레이어블</td></tr>
+      <tr><td>네메시스</td><td>메인 빌런 / 추격자</td><td>NE-α타입 기생체로 강화된 타이런트 T-103</td></tr>
+      <tr><td>니콜라이 지노비예프</td><td>앰브렐라 요원 / 배신자</td><td>생존자 데이터 수집 목적 잠입, 최후 결전 없이 탈출</td></tr>
+      <tr><td>미하일 빅터</td><td>앰브렐라 용병 팀장</td><td>카를로스의 상관, 지하철에서 희생</td></tr>
+    </table>
+  </main>
+</div>
+</body>
+</html>

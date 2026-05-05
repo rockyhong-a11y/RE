@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바이오하자드 레벨레이션스 2 (2015) 공략</title>
+<style>
+:root{--bg:#080808;--card:#111;--sec:#161616;--red:#cc0000;--red2:#ff3333;--red3:#ff6666;--text:#e2e2e2;--dim:#888;--brd:#222;--font:'Segoe UI','Noto Sans KR',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.7}
+a{color:var(--red2);text-decoration:none}a:hover{color:var(--red3)}
+.topbar{background:#0d0d0d;border-bottom:1px solid var(--brd);padding:0 20px;height:49px;display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:100}
+.topbar a{color:var(--dim);font-size:13px}.topbar span{color:var(--brd)}
+.hero{background:linear-gradient(135deg,#050000 0%,#150505 40%,#0a0202 100%);border-bottom:2px solid var(--red);padding:36px 28px 28px}
+.hero h1{font-size:2rem;color:#fff;text-shadow:0 0 20px rgba(204,0,0,.6)}
+.hero h1 span{color:var(--red2)}
+.hero-meta{display:flex;gap:18px;margin-top:12px;flex-wrap:wrap}
+.badge{background:var(--sec);border:1px solid var(--brd);border-radius:4px;padding:4px 12px;font-size:12px;color:var(--dim)}
+.badge b{color:var(--text)}
+.layout{display:grid;grid-template-columns:230px 1fr;max-width:1250px;margin:0 auto}
+.sidebar{background:var(--card);border-right:1px solid var(--brd);position:sticky;top:49px;height:calc(100vh - 49px);overflow-y:auto}
+.sidebar ul{list-style:none;padding:14px 0}
+.sidebar li a{display:block;padding:7px 18px;color:var(--dim);font-size:13px;border-left:3px solid transparent;transition:.2s}
+.sidebar li a:hover,.sidebar li a.active{color:var(--red2);border-left-color:var(--red);background:rgba(204,0,0,.07)}
+.sidebar .sec-label{padding:12px 18px 4px;font-size:11px;color:#555;text-transform:uppercase;letter-spacing:.08em}
+.content{padding:32px 36px;max-width:900px}
+h2{color:var(--red2);font-size:1.3rem;border-bottom:1px solid var(--brd);padding-bottom:8px;margin:32px 0 16px}
+h2:first-child{margin-top:0}
+h3{color:var(--red3);font-size:1.05rem;margin:20px 0 10px}
+p{margin-bottom:12px;color:#ccc}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th{background:var(--red);color:#fff;padding:9px 12px;text-align:left}
+td{padding:8px 12px;border-bottom:1px solid var(--brd)}
+tr:hover td{background:rgba(255,255,255,.03)}
+.img-box{background:var(--sec);border:1px dashed #333;border-radius:6px;padding:24px;text-align:center;color:#555;margin:14px 0;font-size:13px}
+.tip{background:#0a1a0a;border-left:4px solid #2a7a2a;padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.warn{background:#1a0a0a;border-left:4px solid var(--red);padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.boss{background:var(--sec);border-left:4px solid var(--red);padding:16px;margin:14px 0;border-radius:0 6px 6px 0}
+.boss h4{color:var(--red2);margin-bottom:8px}
+ul.steps{margin-left:20px;margin-bottom:12px}
+ul.steps li{margin-bottom:5px;color:#ccc}
+.duo-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0}
+.duo-card{background:var(--sec);border:1px solid var(--brd);border-radius:8px;padding:14px}
+.duo-card.claire h4{color:#e8a0b0}
+.duo-card.barry h4{color:#7ec8a0}
+</style>
+</head>
+<body>
+<nav class="topbar">
+  <a href="../../index.html">🏠 홈</a><span>/</span>
+  <a href="../../index.html#spinoff">외전·스핀오프</a><span>/</span>
+  <span style="color:var(--text)">레벨레이션스 2 (2015)</span>
+</nav>
+<div class="hero">
+  <h1>바이오하자드 <span>레벨레이션스 2</span></h1>
+  <div class="hero-meta">
+    <span class="badge"><b>출시</b> 2015년 2월 (에피소드 순차)</span>
+    <span class="badge"><b>플랫폼</b> PS4·PS3·Xbox·PC·Vita</span>
+    <span class="badge"><b>시점</b> 3인칭 TPS</span>
+    <span class="badge"><b>난이도</b> ★★★☆☆</span>
+    <span class="badge"><b>클리어</b> 약 12~15시간</span>
+  </div>
+</div>
+<div class="layout">
+  <nav class="sidebar">
+    <ul>
+      <li><span class="sec-label">개요</span></li>
+      <li><a href="#overview">게임 소개</a></li>
+      <li><a href="#system">시스템 설명</a></li>
+      <li><span class="sec-label">에피소드 공략</span></li>
+      <li><a href="#ep1">에피소드 1: 갇힌 자들</a></li>
+      <li><a href="#ep2">에피소드 2: 수감자들</a></li>
+      <li><a href="#ep3">에피소드 3: 추방된 자들</a></li>
+      <li><a href="#ep4">에피소드 4: 파멸한 자들</a></li>
+      <li><span class="sec-label">보스</span></li>
+      <li><a href="#bosses">보스 공략</a></li>
+      <li><span class="sec-label">아이템·무기</span></li>
+      <li><a href="#weapons">무기 목록</a></li>
+      <li><a href="#items">중요 아이템</a></li>
+      <li><span class="sec-label">엔딩</span></li>
+      <li><a href="#endings">엔딩 분기</a></li>
+      <li><span class="sec-label">캐릭터</span></li>
+      <li><a href="#characters">등장인물</a></li>
+    </ul>
+  </nav>
+  <main class="content">
+    <h2 id="overview">게임 소개</h2>
+    <p>클레어 레드필드와 배리 버튼이 주인공인 서바이벌 호러 외전. 에피소드 방식으로 순차 발매(주 1회). 섬 감옥을 배경으로 변이한 죄수들(뮤타젠 감염자)과 싸우며 탈출하는 이야기. 클레어+나탈리아(현재)와 배리+모이라(미래) 두 시간대가 교차된다.</p>
+    <div class="img-box">📷 [이미지: 오벤 섬 감옥 외관]</div>
+
+    <h2 id="system">시스템 설명</h2>
+    <div class="duo-grid">
+      <div class="duo-card claire">
+        <h4>클레어 파트</h4>
+        <p>표준 전투 담당. 클레어가 총기 전투. 나탈리아가 적 탐지(적의 기척을 느끼는 특수 능력)와 아이템 수집 보조.</p>
+      </div>
+      <div class="duo-card barry">
+        <h4>배리 파트</h4>
+        <p>배리가 고위력 화기. 모이라가 손전등과 나이프(대미지 비효율이지만 스턴 용도)로 지원. 모이라는 촬영 기능으로 특수 정보 기록.</p>
+      </div>
+    </div>
+    <h3>나탈리아의 탐지 능력</h3>
+    <p>나탈리아는 적이 숨어있는 방향을 감지해 주황색 빛으로 표시. 이를 활용해 스텔스 킬하면 탄약 절약에 효율적이다.</p>
+    <h3>코-옵 플레이</h3>
+    <p>2인 로컬 협동 플레이 지원. 1P가 주인공, 2P가 파트너를 조작.</p>
+    <h3>무기 커스텀</h3>
+    <p>작업대에서 무기에 파츠 장착 가능. 게임 내 산포된 재료를 모아 파츠 제작.</p>
+
+    <h2 id="ep1">에피소드 1: 갇힌 자들</h2>
+    <h3>클레어 파트 — 감옥 1층</h3>
+    <ul class="steps">
+      <li>클레어와 나탈리아가 감옥 감방에서 눈을 뜬다.</li>
+      <li>손목에 팔찌 부착 — 생명 수치 표시.</li>
+      <li>감방 구역 탐색 후 1층 통제실에서 철문 개방.</li>
+      <li>변이한 수감자(뮤타젠트) 첫 조우.</li>
+    </ul>
+    <h3>배리 파트 — 섬 도착</h3>
+    <ul class="steps">
+      <li>시간적으로 6개월 후, 배리가 딸 모이라를 찾아 섬에 상륙.</li>
+      <li>모이라 발견, 함께 내부로 이동.</li>
+      <li>섬 외곽 구역 탐색 — 좀비와 기형 동물 조우.</li>
+    </ul>
+    <div class="boss">
+      <h4>뮤타젠트 (첫 번째 강화 변이체)</h4>
+      <p>큰 몸집, 둔한 공격. 옆면 회피 후 뒤통수 집중 사격.</p>
+    </div>
+
+    <h2 id="ep2">에피소드 2: 수감자들</h2>
+    <h3>감옥 내부 탐색</h3>
+    <ul class="steps">
+      <li>클레어 파트: 감옥 2층~3층 탐색. 세포 구역 → 의무실 경유.</li>
+      <li>나탈리아의 탐지 능력으로 숨겨진 적 확인.</li>
+      <li>배리 파트: 산악 지대 이동, 구 실험시설 발견.</li>
+    </ul>
+    <div class="boss">
+      <h4>암흑 속의 뮤타젠트 (보스)</h4>
+      <p>어두운 창고에서 조우. 나탈리아 탐지 능력으로 위치 파악 필수. 손전등 비추면 잠시 멈춤.</p>
+    </div>
+
+    <h2 id="ep3">에피소드 3: 추방된 자들</h2>
+    <ul class="steps">
+      <li>클레어 파트: 고문실 → 지하 통로 → 안쪽 격리 구역.</li>
+      <li>오벤 박사의 연구 일지 발견 — 실험의 전모 파악.</li>
+      <li>배리 파트: 폐기 시설 → 낡은 마을 → 고탑.</li>
+      <li>모이라의 과거와 현재에 대한 심리적 갈등 전개.</li>
+    </ul>
+    <div class="boss">
+      <h4>글라디아토르 (중간 보스)</h4>
+      <p>강화 갑옷형 변이체. 갑옷 구멍 사이 약점 공격. 포격 혹은 폭발물로 갑옷 파괴 후 집중 사격.</p>
+    </div>
+
+    <h2 id="ep4">에피소드 4: 파멸한 자들</h2>
+    <h3>최종 구역</h3>
+    <ul class="steps">
+      <li>클레어 파트: 오벤 박사의 탑 최상층 돌파.</li>
+      <li>오벤의 정체와 목적(진화 실험) 최종 폭로.</li>
+      <li>배리 파트: 나탈리아(변이 전)를 발견 — 엔딩 분기 발생.</li>
+    </ul>
+    <div class="boss">
+      <h4>알렉스 웨스커 1형태</h4>
+      <p>인간형 보스. 빠른 이동과 강력한 근거리 공격. 회피 후 반격 패턴. 고위력 무기(배리 샷건 등) 적극 활용.</p>
+    </div>
+    <div class="boss">
+      <h4>알렉스 웨스커 2형태 (최종)</h4>
+      <p>거대 변이 형태. 눈(노란색 클러스터) 집중 공격. 배리와 나탈리아 협공으로 약점 공략. 폭발물 타이밍 맞추기가 핵심.</p>
+    </div>
+    <div class="img-box">📷 [이미지: 알렉스 웨스커 최종 변이 형태 전투]</div>
+
+    <h2 id="bosses">보스 전체 목록</h2>
+    <table>
+      <tr><th>보스</th><th>에피소드</th><th>공략 핵심</th></tr>
+      <tr><td>강화 뮤타젠트</td><td>Ep1</td><td>옆면 회피 후 뒤통수 사격</td></tr>
+      <tr><td>암흑 뮤타젠트</td><td>Ep2</td><td>나탈리아 탐지 활용, 손전등 스턴</td></tr>
+      <tr><td>글라디아토르</td><td>Ep3</td><td>폭발물로 갑옷 파괴 후 약점 공격</td></tr>
+      <tr><td>알렉스 웨스커 1형태</td><td>Ep4</td><td>고위력 무기, 회피 반격 패턴</td></tr>
+      <tr><td>알렉스 웨스커 2형태</td><td>Ep4 최종</td><td>배리+나탈리아 협공, 폭발 타이밍</td></tr>
+    </table>
+
+    <h2 id="weapons">무기 목록</h2>
+    <table>
+      <tr><th>무기</th><th>캐릭터</th><th>특징</th></tr>
+      <tr><td>G18 핸드건</td><td>클레어</td><td>기본 권총, 파츠 슬롯 2</td></tr>
+      <tr><td>M40A1 (볼트액션 라이플)</td><td>클레어</td><td>원거리 정밀, 느린 연사</td></tr>
+      <tr><td>배리 핸드건</td><td>배리</td><td>고위력 권총</td></tr>
+      <tr><td>폴저 칼 (SMG)</td><td>배리</td><td>연사형 SMG</td></tr>
+      <tr><td>Hydra (샷건)</td><td>배리</td><td>3연 산탄, 근거리 최강</td></tr>
+      <tr><td>모이라 손전등</td><td>모이라</td><td>적 스턴 효과</td></tr>
+      <tr><td>크로바 (나이프)</td><td>모이라</td><td>스턴 후 피니셔</td></tr>
+    </table>
+
+    <h2 id="items">중요 아이템</h2>
+    <table>
+      <tr><th>아이템</th><th>위치</th><th>용도</th></tr>
+      <tr><td>원소 판지 (카드)</td><td>감옥 통제실</td><td>특정 잠금문 해제</td></tr>
+      <tr><td>황동 열쇠</td><td>1층 창고</td><td>의무실 접근</td></tr>
+      <tr><td>오벤 박사의 일지</td><td>지하 연구실</td><td>스토리 아이템</td></tr>
+      <tr><td>빨간 허브 (허벌)</td><td>각 구역</td><td>HP 회복</td></tr>
+      <tr><td>무기 파츠 재료</td><td>각 구역</td><td>작업대 커스텀용</td></tr>
+    </table>
+
+    <h2 id="endings">엔딩 분기</h2>
+    <div class="warn">⚠ 에피소드 4 배리 파트에서 나탈리아를 어떻게 대우하느냐에 따라 엔딩이 달라진다.</div>
+    <table>
+      <tr><th>엔딩</th><th>조건</th><th>결과</th></tr>
+      <tr><td>배드 엔딩 A</td><td>나탈리아를 의심/버림</td><td>알렉스 웨스커가 나탈리아에 빙의 성공 — 최악의 결말</td></tr>
+      <tr><td>굿 엔딩</td><td>나탈리아를 신뢰하고 보호</td><td>알렉스 격퇴, 배리·모이라·나탈리아 탈출 성공</td></tr>
+      <tr><td>트루 엔딩</td><td>굿 엔딩 + 모이라 생존 (특정 조건)</td><td>모이라가 알렉스 최종 격파, 클레어 구출 완결</td></tr>
+    </table>
+    <div class="tip">💡 트루 엔딩 조건: 배리 파트에서 모이라 생존 루트 유지. 에피소드 3 배리 파트의 분기 선택지 확인.</div>
+
+    <h2 id="characters">등장인물</h2>
+    <table>
+      <tr><th>이름</th><th>역할</th><th>특이사항</th></tr>
+      <tr><td>클레어 레드필드</td><td>주인공 (현재 파트)</td><td>RE2 이후 테라세이브 소속 NGO 활동가</td></tr>
+      <tr><td>나탈리아 코르도바</td><td>클레어 파트너</td><td>특수 능력으로 적 탐지, 정체에 비밀</td></tr>
+      <tr><td>배리 버튼</td><td>주인공 (미래 파트)</td><td>RE1 생존자, 딸 모이라 구출에 나섬</td></tr>
+      <tr><td>모이라 버튼</td><td>배리 파트너 / 배리의 딸</td><td>총기 트라우마로 직접 사용 거부, 손전등+나이프</td></tr>
+      <tr><td>알렉스 웨스커</td><td>메인 빌런</td><td>앨버트 웨스커의 누이, 불멸 실험 진행 중</td></tr>
+    </table>
+  </main>
+</div>
+</body>
+</html>

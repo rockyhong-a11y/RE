@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바이오하자드 시리즈 연표</title>
+<style>
+:root{--bg:#080808;--card:#111;--sec:#161616;--red:#cc0000;--red2:#ff3333;--red3:#ff6666;--text:#e2e2e2;--dim:#888;--brd:#222;--font:'Segoe UI','Noto Sans KR',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.7}
+a{color:var(--red2);text-decoration:none}a:hover{color:var(--red3)}
+.topbar{background:#0d0d0d;border-bottom:1px solid var(--brd);padding:0 20px;height:49px;display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:100}
+.topbar a{color:var(--dim);font-size:13px}.topbar span{color:var(--brd)}
+.hero{background:linear-gradient(135deg,#000808 0%,#081818 40%,#030d0d 100%);border-bottom:2px solid var(--red);padding:36px 28px 28px}
+.hero h1{font-size:2rem;color:#fff;text-shadow:0 0 20px rgba(204,0,0,.6)}
+.hero h1 span{color:var(--red2)}
+.hero p{color:#888;margin-top:10px}
+.layout{display:grid;grid-template-columns:230px 1fr;max-width:1250px;margin:0 auto}
+.sidebar{background:var(--card);border-right:1px solid var(--brd);position:sticky;top:49px;height:calc(100vh - 49px);overflow-y:auto}
+.sidebar ul{list-style:none;padding:14px 0}
+.sidebar li a{display:block;padding:7px 18px;color:var(--dim);font-size:13px;border-left:3px solid transparent;transition:.2s}
+.sidebar li a:hover,.sidebar li a.active{color:var(--red2);border-left-color:var(--red);background:rgba(204,0,0,.07)}
+.sidebar .sec-label{padding:12px 18px 4px;font-size:11px;color:#555;text-transform:uppercase;letter-spacing:.08em}
+.content{padding:32px 36px;max-width:900px}
+h2{color:var(--red2);font-size:1.3rem;border-bottom:1px solid var(--brd);padding-bottom:8px;margin:32px 0 16px}
+h2:first-child{margin-top:0}
+h3{color:var(--red3);font-size:1.05rem;margin:20px 0 10px}
+p{margin-bottom:12px;color:#ccc}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th{background:var(--red);color:#fff;padding:9px 12px;text-align:left}
+td{padding:8px 12px;border-bottom:1px solid var(--brd);vertical-align:top}
+tr:hover td{background:rgba(255,255,255,.03)}
+.tl{position:relative;padding-left:24px;margin:0}
+.tl::before{content:'';position:absolute;left:8px;top:0;bottom:0;width:2px;background:var(--brd)}
+.tl-item{position:relative;padding:12px 0 12px 20px;border-bottom:1px solid #161616}
+.tl-item::before{content:'';position:absolute;left:-4px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--red);border:2px solid var(--bg)}
+.tl-year{color:var(--red2);font-weight:bold;font-size:0.95rem}
+.tl-game{color:var(--dim);font-size:12px;margin-left:8px}
+.tl-desc{color:#bbb;font-size:14px;margin-top:4px}
+.virus-tree{background:var(--sec);border:1px solid var(--brd);border-radius:8px;padding:20px;margin:16px 0}
+.virus-tree h4{color:var(--red3);margin-bottom:12px}
+.vt-line{display:flex;align-items:center;margin:6px 0;font-size:13px}
+.vt-name{color:var(--text);min-width:160px}
+.vt-arrow{color:var(--brd);margin:0 8px}
+.vt-effect{color:#aaa}
+.tip{background:#0a1a0a;border-left:4px solid #2a7a2a;padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+</style>
+</head>
+<body>
+<nav class="topbar">
+  <a href="../index.html">🏠 홈</a><span>/</span>
+  <span style="color:var(--text)">시리즈 연표</span>
+</nav>
+<div class="hero">
+  <h1>바이오하자드 <span>시리즈 연표</span></h1>
+  <p>작품 내 시간순 이벤트 타임라인 및 바이러스·조직 계보</p>
+</div>
+<div class="layout">
+  <nav class="sidebar">
+    <ul>
+      <li><span class="sec-label">연표</span></li>
+      <li><a href="#tl-pre">태동기 (1960~1990년대)</a></li>
+      <li><a href="#tl-1998">라쿤시티 사태 (1998)</a></li>
+      <li><a href="#tl-2000">2000년대 초</a></li>
+      <li><a href="#tl-2004">RE4 시대 (2004)</a></li>
+      <li><a href="#tl-2009">RE5 시대 (2009)</a></li>
+      <li><a href="#tl-2012">RE6 시대 (2013)</a></li>
+      <li><a href="#tl-2017">RE7 시대 (2017)</a></li>
+      <li><a href="#tl-2021">RE8 시대 (2021)</a></li>
+      <li><span class="sec-label">바이러스 계보</span></li>
+      <li><a href="#viruses">바이러스 계보도</a></li>
+      <li><a href="#progenitor">원형 바이러스</a></li>
+      <li><span class="sec-label">조직 변천</span></li>
+      <li><a href="#orgs">앰브렐라 변천사</a></li>
+    </ul>
+  </nav>
+  <main class="content">
+    <h2 id="tl-pre">태동기 (1960s~1990s)</h2>
+    <div class="tl">
+      <div class="tl-item">
+        <span class="tl-year">1960년대</span>
+        <div class="tl-desc">오즈웰 스펜서, 에드워드 애셔포드, 제임스 마커스가 스펜서 저택 건축. 원형 바이러스(프로제니터 바이러스) 발견 원정 출발.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">1967년</span>
+        <div class="tl-desc">아프리카 오지 식물에서 프로제니터 바이러스 채집 성공. 앰브렐라 제약 창립 계획 시작.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">1969년</span>
+        <div class="tl-desc">앰브렐라 코퍼레이션 정식 창립. 공식적으로는 의약품·화장품 다국적 기업. 실제로는 바이오 무기 개발 조직.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">1978년</span>
+        <div class="tl-desc">마커스 박사가 프로제니터+거머리 유전자 조합으로 T바이러스 원형 개발. 앰브렐라 훈련 학교(아카데미) 설립.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">1981년</span>
+        <div class="tl-desc">앨버트 웨스커, 윌리엄 버킨 앰브렐라 훈련 아카데미 입학. 마커스 박사 지도 하에 훈련.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">1988년</span>
+        <div class="tl-desc">웨스커와 버킨의 지시로 마커스 박사 암살. T바이러스 연구 성과 탈취. 버킨 G바이러스 연구 시작.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">1991~1996년</span>
+        <div class="tl-desc">앨버트 웨스커 S.T.A.R.S. 라쿤시 경찰서 지부 팀장 부임. 이중 첩자로 활동 시작.</div>
+      </div>
+    </div>
+
+    <h2 id="tl-1998">라쿤시티 사태 (1998)</h2>
+    <div class="tl">
+      <div class="tl-item">
+        <span class="tl-year">1998년 5월</span>
+        <span class="tl-game">【RE0 배경】</span>
+        <div class="tl-desc">앰브렐라 훈련 학교에서 T바이러스 유출. 재거 어메시(마커스의 분신)가 좀비 사태 유발. S.T.A.R.S. 브라보팀 파견.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">1998년 7월 24일</span>
+        <span class="tl-game">【RE1·REmake 배경】</span>
+        <div class="tl-desc">아캔레이 산 스펜서 저택 인근에서 식인 사건 연속 발생. S.T.A.R.S. 알파팀 파견. 저택 내부에서 T바이러스 감염 연구원·변이체 발견. 웨스커의 배신 발각, 타이런트 전투 후 자폭. 크리스·질 탈출.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">1998년 9월 24일</span>
+        <span class="tl-game">【RE2·RE:2 배경】</span>
+        <div class="tl-desc">라쿤시티 전체에 T바이러스 확산. 버킨이 G바이러스 자가 주사 후 변이. 레온(신입 경찰)·클레어(민간인) 경찰서에서 합류. G형태와 타이런트(Mr. X)와 싸우며 탈출.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">1998년 9월 28일</span>
+        <span class="tl-game">【RE3·RE:3 배경】</span>
+        <div class="tl-desc">라쿤시티 좀비화 최고조. 네메시스가 질 추격. 질·카를로스 탈출. 10월 1일 미국 정부의 열핵 미사일 투하로 라쿤시티 완전 소멸.</div>
+      </div>
+    </div>
+
+    <h2 id="tl-2000">2000년대 초 (1998~2003)</h2>
+    <div class="tl">
+      <div class="tl-item">
+        <span class="tl-year">1998년 12월</span>
+        <span class="tl-game">【CV 배경】</span>
+        <div class="tl-desc">클레어가 앰브렐라 파리 지부 침입 중 체포. 록포트 섬 수용소로 이송. 앰브렐라 록포트 연구소에서 클레어·스티브 탈출 시도. 알프레드·알렉시아 애셔포드와 전투. 크리스 구출 도착. 남극 기지에서 알렉시아 처치.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">2003년</span>
+        <div class="tl-desc">앰브렐라 코퍼레이션 공식 해체. 라쿤시티 소송 패소, 주가 폭락, 회사 청산. 바이오 무기 기술과 균주는 암시장에 유출.</div>
+      </div>
+    </div>
+
+    <h2 id="tl-2004">RE4 시대 (2004)</h2>
+    <div class="tl">
+      <div class="tl-item">
+        <span class="tl-year">2004년</span>
+        <span class="tl-game">【RE4·RE:4 배경】</span>
+        <div class="tl-desc">대통령 딸 애슐리가 로스 이루미나도스 교단에 납치. 레온이 스페인 농촌에 파견. 플라가 기생체(Las Plagas) 감염 사태. 살라자르·새들러 처치. 웨스커의 첩자 크라우저도 제거. Ada가 G바이러스 샘플 탈취.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">2005년</span>
+        <span class="tl-game">【Rev1 배경】</span>
+        <div class="tl-desc">지중해 퀸 제노비아 유람선에서 t-아비쏘스 바이러스 살포. 질·파커가 유람선 탐색. FBC 내부 부패 폭로.</div>
+      </div>
+    </div>
+
+    <h2 id="tl-2009">RE5 시대 (2009)</h2>
+    <div class="tl">
+      <div class="tl-item">
+        <span class="tl-year">2009년</span>
+        <span class="tl-game">【RE5 배경】</span>
+        <div class="tl-desc">아프리카 키자마 고원에서 우로보로스 바이러스 살포 의혹. BSAA 크리스·쉐바 파견. 세뇌된 질 발렌타인을 해방. 웨스커의 최종 계획(우로보로스 전 세계 살포) 저지. 화산에서 웨스커 최종 사망.</div>
+      </div>
+    </div>
+
+    <h2 id="tl-2012">RE6 시대 (2013)</h2>
+    <div class="tl">
+      <div class="tl-item">
+        <span class="tl-year">2013년</span>
+        <span class="tl-game">【RE6 배경】</span>
+        <div class="tl-desc">C바이러스를 이용한 세계 동시다발 바이오테러. 레온 캠페인: 미국 대통령 감염 사태 대응. 크리스 캠페인: 동유럽 테러 진압. 제이크 캠페인: 항체 보유자 무이 쉬 보호. Ada 캠페인: 배후 음모 해결. 최종 빌런 시몬스·데렉 시몬스 처치.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">2015년</span>
+        <span class="tl-game">【Rev2 배경】</span>
+        <div class="tl-desc">클레어·나탈리아가 오벤 섬 감옥에 납치. 배리가 딸 모이라 구출. 알렉스 웨스커(앨버트의 누이)의 불멸 실험 저지.</div>
+      </div>
+    </div>
+
+    <h2 id="tl-2017">RE7 시대 (2017)</h2>
+    <div class="tl">
+      <div class="tl-item">
+        <span class="tl-year">2017년</span>
+        <span class="tl-game">【RE7 배경】</span>
+        <div class="tl-desc">루이지애나 베이커 농장에서 민간인 에탄 윈터스가 실종된 아내 미아를 찾아 침입. 베이커 가족이 몰도바 곰팡이(E형)에 감염·변이. 유발자는 케이던스 기생체 보유 소녀 에비. BSAA와 블루 엄브렐라의 협력으로 에탄·미아 구출. 크리스가 마지막에 등장.</div>
+      </div>
+    </div>
+
+    <h2 id="tl-2021">RE8 시대 (2021)</h2>
+    <div class="tl">
+      <div class="tl-item">
+        <span class="tl-year">2021년</span>
+        <span class="tl-game">【RE8 배경】</span>
+        <div class="tl-desc">크리스가 에탄 가족 거처를 급습, 미아를 사살하고 아기 로즈마리를 납치. 루마니아 카도무 마을로 이동. 에탄이 4명의 영주(드미트레스쿠·베네바토·모로·하이젠베르크)를 차례로 처치. 마더 미란다가 에반 부활 의식을 진행하나 에탄이 방해. 에탄이 마을 전체를 폭파해 미란다를 소멸. 에탄도 폭발에 소멸.</div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">2038년 (DLC)</span>
+        <span class="tl-game">【RE8 DLC: Shadows of Rose】</span>
+        <div class="tl-desc">성장한 로즈마리가 자신의 케이던스 능력을 제거하기 위해 몰도바 크리스탈 세계 속으로 들어간다. 에탄의 영혼이 인도함.</div>
+      </div>
+    </div>
+
+    <h2 id="viruses">바이러스 계보도</h2>
+    <div class="virus-tree">
+      <h4>바이러스 가계도</h4>
+      <div class="vt-line">
+        <span class="vt-name">프로제니터 바이러스</span>
+        <span class="vt-arrow">→</span>
+        <span class="vt-effect">모든 앰브렐라 바이러스의 원형 (1967년 아프리카 식물에서 채집)</span>
+      </div>
+      <div class="vt-line" style="padding-left:20px">
+        <span class="vt-name">T바이러스</span>
+        <span class="vt-arrow">→</span>
+        <span class="vt-effect">좀비·타이런트 변이 유발 — RE1·2·3·CV에서 핵심 위협</span>
+      </div>
+      <div class="vt-line" style="padding-left:40px">
+        <span class="vt-name">G바이러스</span>
+        <span class="vt-arrow">→</span>
+        <span class="vt-effect">지속 진화형 변이 — 버킨이 개발, RE2 핵심 위협</span>
+      </div>
+      <div class="vt-line" style="padding-left:40px">
+        <span class="vt-name">T-베로니카</span>
+        <span class="vt-arrow">→</span>
+        <span class="vt-effect">식물 기반 변형 T바이러스 — 알렉시아 개발, CV 핵심</span>
+      </div>
+      <div class="vt-line" style="padding-left:40px">
+        <span class="vt-name">우로보로스</span>
+        <span class="vt-arrow">→</span>
+        <span class="vt-effect">프로제니터+원형 조합 웨스커 개발, RE5 최종 위협</span>
+      </div>
+      <div class="vt-line" style="padding-left:20px">
+        <span class="vt-name">플라가 (Las Plagas)</span>
+        <span class="vt-arrow">→</span>
+        <span class="vt-effect">고대 기생충 — 이성 유지, 군단화 가능 — RE4 핵심</span>
+      </div>
+      <div class="vt-line" style="padding-left:40px">
+        <span class="vt-name">C바이러스</span>
+        <span class="vt-arrow">→</span>
+        <span class="vt-effect">플라가+T바이러스 혼합 — RE6 핵심 위협</span>
+      </div>
+      <div class="vt-line" style="padding-left:20px">
+        <span class="vt-name">몰도바 곰팡이 (E형)</span>
+        <span class="vt-arrow">→</span>
+        <span class="vt-effect">케이던스 기생체 소지자 지배 — RE7·RE8 배경</span>
+      </div>
+      <div class="vt-line" style="padding-left:40px">
+        <span class="vt-name">케이던스 (Cadou)</span>
+        <span class="vt-arrow">→</span>
+        <span class="vt-effect">미란다가 추출, 베이커·카도무 주민 변이에 사용</span>
+      </div>
+    </div>
+
+    <h2 id="progenitor">원형 바이러스 (프로제니터) 설명</h2>
+    <p>아프리카 오지의 특수 식물 우로보로스 우르나 속에서 발견된 자연 바이러스. 생물의 유전자를 강제 재편성하는 특성을 지닌다. 적합한 숙주에서는 초능력을 부여하지만 부적합 숙주에서는 즉사 또는 기형 변이를 일으킨다. 모든 앰브렐라 바이러스 개발의 시초.</p>
+    <div class="tip">💡 웨스커가 타이런트에게 처치당한 후 생환할 수 있었던 것은 원형 바이러스를 자가 주사해 재생력과 초인 능력을 획득했기 때문이다 (RE1 엔딩 비화).</div>
+
+    <h2 id="orgs">앰브렐라 변천사</h2>
+    <table>
+      <tr><th>시기</th><th>상태</th><th>주요 사건</th></tr>
+      <tr><td>1969~1998</td><td>전성기</td><td>글로벌 바이오 무기 개발, 표면상 합법 제약사 운영</td></tr>
+      <tr><td>1998년</td><td>붕괴 시작</td><td>라쿤시티 사태로 T바이러스 유출 폭로, 소송 시작</td></tr>
+      <tr><td>2003년</td><td>공식 해체</td><td>미국 정부 소송 패소, 파산 선고, 회사 청산</td></tr>
+      <tr><td>2003년~</td><td>잔당 활동</td><td>기술·균주 암시장 유출, 후계 조직들 등장</td></tr>
+      <tr><td>2004년~</td><td>블루 엄브렐라 창립</td><td>앰브렐라 기술 인수한 새 조직, BSAA와 협력 — RE7에서 등장</td></tr>
+    </table>
+
+    <h3>앰브렐라 후계 조직</h3>
+    <table>
+      <tr><th>조직</th><th>등장작</th><th>설명</th></tr>
+      <tr><td>로스 이루미나도스</td><td>RE4</td><td>앰브렐라 균주(플라가)를 활용한 스페인 종교 컬트</td></tr>
+      <tr><td>에세덜라(Excella 기업)</td><td>RE5</td><td>웨스커와 손잡은 아프리카 기반 생명 공학 기업</td></tr>
+      <tr><td>NEO앰브렐라</td><td>RE6</td><td>C바이러스 개발·살포, 앰브렐라 정신 계승 표방</td></tr>
+      <tr><td>블루 엄브렐라</td><td>RE7</td><td>구 앰브렐라 임원들이 세운 '선한 방향 전환' 조직, BSAA 협력</td></tr>
+    </table>
+  </main>
+</div>
+</body>
+</html>

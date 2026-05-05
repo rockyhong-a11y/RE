@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바이오하자드 RE:4 (2023) 공략</title>
+<style>
+:root{--bg:#080808;--card:#111;--sec:#161616;--red:#cc0000;--red2:#ff3333;--red3:#ff6666;--text:#e2e2e2;--dim:#888;--brd:#222;--font:'Segoe UI','Noto Sans KR',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.7}
+a{color:var(--red2);text-decoration:none}a:hover{color:var(--red3)}
+.topbar{background:#0d0d0d;border-bottom:1px solid var(--brd);padding:0 20px;height:49px;display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:100}
+.topbar a{color:var(--dim);font-size:13px}.topbar span{color:var(--brd)}
+.hero{background:linear-gradient(135deg,#050a00 0%,#0f1a05 40%,#080d02 100%);border-bottom:2px solid var(--red);padding:36px 28px 28px}
+.hero h1{font-size:2rem;color:#fff;text-shadow:0 0 20px rgba(204,0,0,.6)}
+.hero h1 span{color:var(--red2)}
+.hero-meta{display:flex;gap:18px;margin-top:12px;flex-wrap:wrap}
+.badge{background:var(--sec);border:1px solid var(--brd);border-radius:4px;padding:4px 12px;font-size:12px;color:var(--dim)}
+.badge b{color:var(--text)}
+.layout{display:grid;grid-template-columns:230px 1fr;max-width:1250px;margin:0 auto}
+.sidebar{background:var(--card);border-right:1px solid var(--brd);position:sticky;top:49px;height:calc(100vh - 49px);overflow-y:auto}
+.sidebar ul{list-style:none;padding:14px 0}
+.sidebar li a{display:block;padding:7px 18px;color:var(--dim);font-size:13px;border-left:3px solid transparent;transition:.2s}
+.sidebar li a:hover,.sidebar li a.active{color:var(--red2);border-left-color:var(--red);background:rgba(204,0,0,.07)}
+.sidebar .sec-label{padding:12px 18px 4px;font-size:11px;color:#555;text-transform:uppercase;letter-spacing:.08em}
+.content{padding:32px 36px;max-width:900px}
+h2{color:var(--red2);font-size:1.3rem;border-bottom:1px solid var(--brd);padding-bottom:8px;margin:32px 0 16px}
+h2:first-child{margin-top:0}
+h3{color:var(--red3);font-size:1.05rem;margin:20px 0 10px}
+p{margin-bottom:12px;color:#ccc}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th{background:var(--red);color:#fff;padding:9px 12px;text-align:left}
+td{padding:8px 12px;border-bottom:1px solid var(--brd)}
+tr:hover td{background:rgba(255,255,255,.03)}
+.img-box{background:var(--sec);border:1px dashed #333;border-radius:6px;padding:24px;text-align:center;color:#555;margin:14px 0;font-size:13px}
+.tip{background:#0a1a0a;border-left:4px solid #2a7a2a;padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.warn{background:#1a0a0a;border-left:4px solid var(--red);padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.boss{background:var(--sec);border-left:4px solid var(--red);padding:16px;margin:14px 0;border-radius:0 6px 6px 0}
+.boss h4{color:var(--red2);margin-bottom:8px}
+ul.steps{margin-left:20px;margin-bottom:12px}
+ul.steps li{margin-bottom:5px;color:#ccc}
+.merchant-box{background:#0a0a00;border:1px solid #332200;border-radius:8px;padding:16px;margin:14px 0}
+.merchant-box h4{color:#ffcc44;margin-bottom:8px}
+</style>
+</head>
+<body>
+<nav class="topbar">
+  <a href="../../index.html">🏠 홈</a><span>/</span>
+  <a href="../../index.html#remake">리메이크</a><span>/</span>
+  <span style="color:var(--text)">RE:4 (2023)</span>
+</nav>
+<div class="hero">
+  <h1>바이오하자드 <span>RE:4</span></h1>
+  <div class="hero-meta">
+    <span class="badge"><b>출시</b> 2023년 3월</span>
+    <span class="badge"><b>플랫폼</b> PS5·PS4·Xbox Series·PC</span>
+    <span class="badge"><b>시점</b> 3인칭 TPS</span>
+    <span class="badge"><b>난이도</b> ★★★☆☆</span>
+    <span class="badge"><b>클리어</b> 약 15~20시간</span>
+  </div>
+</div>
+<div class="layout">
+  <nav class="sidebar">
+    <ul>
+      <li><span class="sec-label">개요</span></li>
+      <li><a href="#overview">게임 소개</a></li>
+      <li><a href="#system">전투 시스템</a></li>
+      <li><span class="sec-label">공략</span></li>
+      <li><a href="#ch1">마을 (Chapter 1~5)</a></li>
+      <li><a href="#ch2">성 (Chapter 6~12)</a></li>
+      <li><a href="#ch3">섬 (Chapter 13~16)</a></li>
+      <li><span class="sec-label">보스</span></li>
+      <li><a href="#bosses">보스 공략</a></li>
+      <li><span class="sec-label">상점·업그레이드</span></li>
+      <li><a href="#merchant">상인 & 업그레이드</a></li>
+      <li><a href="#weapons">무기 목록</a></li>
+      <li><a href="#treasures">보물 & 블루 메달</a></li>
+      <li><span class="sec-label">사이드</span></li>
+      <li><a href="#sidequests">사이드 퀘스트</a></li>
+      <li><span class="sec-label">엔딩</span></li>
+      <li><a href="#endings">엔딩 정보</a></li>
+      <li><span class="sec-label">캐릭터</span></li>
+      <li><a href="#characters">등장인물</a></li>
+    </ul>
+  </nav>
+  <main class="content">
+    <h2 id="overview">게임 소개</h2>
+    <p>2005년 바이오하자드 4의 완전 리메이크. RE Engine으로 재구축한 스페인 농촌 마을·성·섬의 공간을 오리지널보다 더 넓고 탐색 요소가 풍부하게 재설계했다. 나이프 패리(막기) 시스템과 스텔스 어프로치가 추가되어 전술적 다양성이 대폭 향상됐다.</p>
+    <div class="img-box">📷 [이미지: 스페인 농촌 마을 전경 — RE:4 리메이크]</div>
+
+    <h2 id="system">전투 시스템</h2>
+    <h3>나이프 패리 & 피니셔</h3>
+    <p>적 공격을 나이프로 막아낼 수 있다. 패리 성공 시 상대를 스태거 상태로 만들어 발차기(멀리) 또는 머리 나이프 꽂기 가능. 나이프는 내구도가 있으며 수리 가능(상인).</p>
+    <div class="tip">💡 보스의 일부 공격도 패리 가능 — 오프리하임 체인소 공격, 체인소 가나도 공격 등 타이밍에 주의.</div>
+    <h3>스텔스 킬</h3>
+    <p>적의 시야 밖에서 접근하면 스텔스 어프로치가 가능. 나이프로 원샷 처치. 탄약 절약에 효과적.</p>
+    <h3>파라솔라스 (기생충)</h3>
+    <p>가나도 머리에서 기생충이 나오면 반드시 총격으로 제거. 방치 시 주변 가나도를 부활시키거나 자폭한다. 산탄총이나 폭발물이 효과적.</p>
+    <h3>애슐리 보호</h3>
+    <p>2막부터 애슐리를 동반. "엎드려!" 명령으로 위기 회피 가능. 애슐리 HP가 0이 되면 게임오버이므로 주의. 3막에서 철갑옷 착용 시 일시적으로 무적.</p>
+    <h3>상인 & 셀라</h3>
+    <p>상인(The Merchant)에게서 무기 구매, 업그레이드, 보석 세공을 할 수 있다. 황금 달걀 같은 고가 아이템을 팔아 페세타(화폐)를 모으자.</p>
+
+    <h2 id="ch1">마을 (Chapter 1~5)</h2>
+    <h3>농촌 마을 도착</h3>
+    <ul class="steps">
+      <li>스페인 시골 마을 탐색. 주민들이 모두 가나도화.</li>
+      <li><b>핸드건 (SG-09)</b> 시작 무기.</li>
+      <li>첫 번째 마을 이벤트: 집단 가나도 습격 — 종탑에서 종을 울려 분산.</li>
+      <li>보트로 호수 이동 전 아이테머블 탐색.</li>
+    </ul>
+    <div class="img-box">📷 [이미지: 마을 집단전 — 레온이 체인소 가나도와 대치]</div>
+    <h3>호수 & 동굴</h3>
+    <ul class="steps">
+      <li>낚시꾼 오두막에서 상인 처음 등장.</li>
+      <li>호수의 물 속에서 <b>클라우저 (Destroyer)</b> 측 보물 획득 가능.</li>
+      <li>동굴 내 퍼즐 — 석판 심볼 맞추기.</li>
+    </ul>
+    <div class="boss">
+      <h4>델 라고 (호수 괴물)</h4>
+      <p>작살 보트 전투. 물속으로 뛰어드는 쪽 방향에 작살 조준. 그물에 걸리면 나이프로 자르기. 서브 머신건이나 폭발물 적극 활용.</p>
+    </div>
+    <div class="boss">
+      <h4>엘 히간테 (거인)</h4>
+      <p>마을 광장. 등에 달라붙어 기생충 나이프 공격. 개를 풀어 도움받기 가능. 화염탄으로 이동 속도 제한.</p>
+    </div>
+
+    <h2 id="ch2">성 (Chapter 6~12)</h2>
+    <h3>살라자르 성</h3>
+    <ul class="steps">
+      <li>오론 살라자르의 성 내부 탐색.</li>
+      <li>사이드 퀘스트 다수 등장 — 상인 추천 업무.</li>
+      <li><b>체인소 (볼칸 살바도르)</b> 변종 가나도 등장.</li>
+    </ul>
+    <div class="boss">
+      <h4>가나도 기병 (말 탄 가나도)</h4>
+      <p>기둥 뒤 엄폐 → 말에 사격 → 낙마 후 집중 공격.</p>
+    </div>
+    <div class="boss">
+      <h4>게렉 (용사 가나도)</h4>
+      <p>2단계 변신 보스. 1형태: 방패 파괴 후 반격. 2형태: 파라솔라스 노출 후 폭발 공격. 총격으로 기생충 제거가 필수.</p>
+    </div>
+    <div class="boss">
+      <h4>오론 살라자르 2형태</h4>
+      <p>식물 변이 형태. 개구부(입)에 집중 사격. 촉수 공격은 구르기로 회피. 폭발물 효과적.</p>
+    </div>
+    <h3>섬 이전 (Ada 루트 — Separate Ways)</h3>
+    <p>DLC Separate Ways에서는 Ada Wong의 시점으로 성을 탐색하는 스토리가 전개된다.</p>
+
+    <h2 id="ch3">섬 (Chapter 13~16)</h2>
+    <ul class="steps">
+      <li>라모네스 군사 기지에 침투.</li>
+      <li>레지네라도 · 아이언 메이든 등장 — 나이프 패리로 심장(파라솔라스)노출 공격.</li>
+      <li><b>세미오토 라이플 (CQBR)</b> 권장 무기.</li>
+    </ul>
+    <div class="boss">
+      <h4>크라우저 (Jack Krauser)</h4>
+      <p>나이프 전투. 뮤턴트 팔 공격 패리 가능. 나이프 + 총격 병행. 그래플 공격 타이밍에 카운터. RE:4 오리지널의 QTE 대신 실시간 나이프 배틀로 변경.</p>
+    </div>
+    <div class="boss">
+      <h4>새들러 (최종 보스)</h4>
+      <p>거대 기생충 형태. 눈(노란색 구체) 집중 사격 → 스태거 후 다가가 대미지. Ada의 로켓 런처로 피니시.</p>
+    </div>
+
+    <h2 id="bosses">보스 목록</h2>
+    <table>
+      <tr><th>보스</th><th>위치</th><th>공략 핵심</th></tr>
+      <tr><td>델 라고</td><td>호수</td><td>작살 보트전, 그물 나이프 절단</td></tr>
+      <tr><td>엘 히간테</td><td>마을 광장</td><td>등의 기생충 나이프 공격</td></tr>
+      <tr><td>게렉</td><td>성 아레나</td><td>파라솔라스 노출 후 집중 사격</td></tr>
+      <tr><td>살라자르</td><td>성 왕좌실</td><td>개구부(입) 집중 사격</td></tr>
+      <tr><td>레지네라도</td><td>섬</td><td>열화상 장비로 심장 탐지 후 공격</td></tr>
+      <tr><td>크라우저</td><td>섬 유적</td><td>나이프 패리 카운터 전투</td></tr>
+      <tr><td>새들러</td><td>섬 최종</td><td>눈 집중 → 로켓 런처 피니시</td></tr>
+    </table>
+
+    <h2 id="merchant">상인 & 업그레이드</h2>
+    <div class="merchant-box">
+      <h4>💰 상인 (The Merchant)</h4>
+      <p>게임 전반에 걸쳐 등장. 사이드 퀘스트 완료로 스피넬(파란 보석) 획득 → 특수 아이템 교환. 무기 개조 업그레이드, 케이스(가방) 확장도 가능.</p>
+    </div>
+    <h3>업그레이드 항목</h3>
+    <table>
+      <tr><th>항목</th><th>효과</th><th>비고</th></tr>
+      <tr><td>화력 (Power)</td><td>공격력 증가</td><td>레벨당 비용 증가</td></tr>
+      <tr><td>장전 속도</td><td>리로드 시간 단축</td><td>전투 흐름 개선</td></tr>
+      <tr><td>조준 안정성</td><td>회피 중 정확도 유지</td><td>이동 중 사격에 유용</td></tr>
+      <tr><td>탄창 용량</td><td>장탄 수 증가</td><td>보스전에서 필수</td></tr>
+      <tr><td>독점 업그레이드</td><td>무기별 특수 효과</td><td>최대 레벨 도달 시 해금</td></tr>
+    </table>
+
+    <h2 id="weapons">무기 목록</h2>
+    <table>
+      <tr><th>무기</th><th>종류</th><th>획득</th><th>독점 업그레이드</th></tr>
+      <tr><td>SG-09 R</td><td>핸드건</td><td>시작</td><td>치명타율 5배 증가</td></tr>
+      <tr><td>Red9</td><td>핸드건</td><td>마을 선박 잔해</td><td>화력 +0.3</td></tr>
+      <tr><td>화염방사기</td><td>특수</td><td>성 창고</td><td>연료 용량 2배</td></tr>
+      <tr><td>볼트 스로어</td><td>석궁</td><td>상인 구매</td><td>볼트 회수 가능</td></tr>
+      <tr><td>CQBR 어설트 라이플</td><td>돌격소총</td><td>섬 군사기지</td><td>치명타율 5배</td></tr>
+      <tr><td>세미오토 라이플</td><td>저격</td><td>상인 구매</td><td>스코프 배율 향상</td></tr>
+      <tr><td>스파게티 런처</td><td>로켓 런처</td><td>사이드 퀘스트 보상</td><td>무제한 탄약 (조건부)</td></tr>
+      <tr><td>W-870 (산탄총)</td><td>샷건</td><td>상인 구매 (성)</td><td>관통 탄수 증가</td></tr>
+    </table>
+
+    <h2 id="treasures">보물 & 블루 메달</h2>
+    <h3>블루 메달리온</h3>
+    <p>마을·성·섬 각 구역에 묶여 있는 파란 메달을 쏴서 맞추는 상인 추천 과제. 지정 수량 달성 시 스피넬과 교환.</p>
+    <h3>주요 보물</h3>
+    <table>
+      <tr><th>보물</th><th>위치</th><th>가치</th></tr>
+      <tr><td>황금 달걀 (드롭)</td><td>암탉 알/가나도 드롭</td><td>3,000P</td></tr>
+      <tr><td>루비 (빨간 보석)</td><td>마을 각지</td><td>세공 시 가치 상승</td></tr>
+      <tr><td>황금 가지 (장식품)</td><td>성 각 방</td><td>보석 끼워 판매</td></tr>
+      <tr><td>크라운 장식품</td><td>성 왕좌실</td><td>보석 3개 세공 시 최고가</td></tr>
+    </table>
+
+    <h2 id="sidequests">사이드 퀘스트</h2>
+    <table>
+      <tr><th>퀘스트명</th><th>위치</th><th>보상</th></tr>
+      <tr><td>마을 악당 처치</td><td>마을 각지</td><td>스피넬 2개</td></tr>
+      <tr><td>쥐덫 해제</td><td>마을 농가</td><td>나이프 업그레이드 재료</td></tr>
+      <tr><td>청동 수취인 상</td><td>성 예배당</td><td>보물 상자 열쇠</td></tr>
+      <tr><td>기사 갑옷 신체 부위</td><td>성 각 방</td><td>기사 갑옷 세트 판매</td></tr>
+      <tr><td>섬 저격수 제거</td><td>섬 외곽</td><td>스피넬 3개</td></tr>
+    </table>
+
+    <h2 id="endings">엔딩 정보</h2>
+    <p>단일 엔딩. 레온이 새들러를 처치하고 애슐리와 함께 탈출. Ada의 진짜 의뢰인의 정체(오리지널과 동일한 암시)가 밝혀지며 미래를 암시하는 장면으로 마무리. DLC Separate Ways에서 Ada의 시점 엔딩이 추가된다.</p>
+
+    <h2 id="characters">등장인물</h2>
+    <table>
+      <tr><th>이름</th><th>역할</th><th>특이사항</th></tr>
+      <tr><td>레온 S. 케네디</td><td>주인공 (정부 요원)</td><td>RE2 사건 후 성장, 대통령 경호원</td></tr>
+      <tr><td>애슐리 그레이엄</td><td>보호 대상 (대통령 딸)</td><td>3막에서 철갑옷 착용 구간 존재</td></tr>
+      <tr><td>Ada Wong</td><td>조력자 / 스파이</td><td>DLC Separate Ways 주인공</td></tr>
+      <tr><td>오론 살라자르</td><td>성 지배자 / 중간 보스</td><td>플라가에 감염된 어린 귀족</td></tr>
+      <tr><td>오스문도 새들러</td><td>최종 보스 / 로스 이루미나도스 교주</td><td>거대 기생충 형태로 변신</td></tr>
+      <tr><td>잭 크라우저</td><td>라이벌 / 보스</td><td>레온의 전 동료, 나이프 전투 라이벌</td></tr>
+      <tr><td>루이스 세라</td><td>조력자 (내부 스파이)</td><td>로스 이루미나도스의 과학자, 배신</td></tr>
+    </table>
+  </main>
+</div>
+</body>
+</html>

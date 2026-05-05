@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바이오하자드 RE:2 (2019) 공략</title>
+<style>
+:root{--bg:#080808;--card:#111;--sec:#161616;--red:#cc0000;--red2:#ff3333;--red3:#ff6666;--text:#e2e2e2;--dim:#888;--brd:#222;--font:'Segoe UI','Noto Sans KR',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.7}
+a{color:var(--red2);text-decoration:none}a:hover{color:var(--red3)}
+.topbar{background:#0d0d0d;border-bottom:1px solid var(--brd);padding:0 20px;height:49px;display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:100}
+.topbar a{color:var(--dim);font-size:13px}.topbar span{color:var(--brd)}
+.hero{background:linear-gradient(135deg,#0a0000 0%,#1a0a0a 40%,#0d0505 100%);border-bottom:2px solid var(--red);padding:36px 28px 28px}
+.hero h1{font-size:2rem;color:#fff;text-shadow:0 0 20px rgba(204,0,0,.6)}
+.hero h1 span{color:var(--red2)}
+.hero-meta{display:flex;gap:18px;margin-top:12px;flex-wrap:wrap}
+.badge{background:var(--sec);border:1px solid var(--brd);border-radius:4px;padding:4px 12px;font-size:12px;color:var(--dim)}
+.badge b{color:var(--text)}
+.layout{display:grid;grid-template-columns:230px 1fr;max-width:1250px;margin:0 auto}
+.sidebar{background:var(--card);border-right:1px solid var(--brd);position:sticky;top:49px;height:calc(100vh - 49px);overflow-y:auto}
+.sidebar ul{list-style:none;padding:14px 0}
+.sidebar li a{display:block;padding:7px 18px;color:var(--dim);font-size:13px;border-left:3px solid transparent;transition:.2s}
+.sidebar li a:hover,.sidebar li a.active{color:var(--red2);border-left-color:var(--red);background:rgba(204,0,0,.07)}
+.sidebar .sec-label{padding:12px 18px 4px;font-size:11px;color:#555;text-transform:uppercase;letter-spacing:.08em}
+.content{padding:32px 36px;max-width:900px}
+h2{color:var(--red2);font-size:1.3rem;border-bottom:1px solid var(--brd);padding-bottom:8px;margin:32px 0 16px}
+h2:first-child{margin-top:0}
+h3{color:var(--red3);font-size:1.05rem;margin:20px 0 10px}
+p{margin-bottom:12px;color:#ccc}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th{background:var(--red);color:#fff;padding:9px 12px;text-align:left}
+td{padding:8px 12px;border-bottom:1px solid var(--brd)}
+tr:hover td{background:rgba(255,255,255,.03)}
+.img-box{background:var(--sec);border:1px dashed #333;border-radius:6px;padding:24px;text-align:center;color:#555;margin:14px 0;font-size:13px}
+.tip{background:#0a1a0a;border-left:4px solid #2a7a2a;padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.warn{background:#1a0a0a;border-left:4px solid var(--red);padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.boss{background:var(--sec);border-left:4px solid var(--red);padding:16px;margin:14px 0;border-radius:0 6px 6px 0}
+.boss h4{color:var(--red2);margin-bottom:8px}
+.route-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0}
+.route-card{background:var(--sec);border:1px solid var(--brd);border-radius:8px;padding:16px}
+.route-card h4{margin-bottom:10px}
+.route-card.leon h4{color:#4a90d9}
+.route-card.claire h4{color:#e8a0b0}
+ul.steps{margin-left:20px;margin-bottom:12px}
+ul.steps li{margin-bottom:5px;color:#ccc}
+</style>
+</head>
+<body>
+<nav class="topbar">
+  <a href="../../index.html">🏠 홈</a><span>/</span>
+  <a href="../../index.html#remake">리메이크</a><span>/</span>
+  <span style="color:var(--text)">RE:2 (2019)</span>
+</nav>
+<div class="hero">
+  <h1>바이오하자드 <span>RE:2</span></h1>
+  <div class="hero-meta">
+    <span class="badge"><b>출시</b> 2019년 1월</span>
+    <span class="badge"><b>플랫폼</b> PS4·Xbox One·PC</span>
+    <span class="badge"><b>시점</b> 3인칭 TPS</span>
+    <span class="badge"><b>난이도</b> ★★★☆☆</span>
+    <span class="badge"><b>클리어</b> 약 8~12시간/시나리오</span>
+  </div>
+</div>
+<div class="layout">
+  <nav class="sidebar">
+    <ul>
+      <li><span class="sec-label">개요</span></li>
+      <li><a href="#overview">게임 소개</a></li>
+      <li><a href="#system">시스템 설명</a></li>
+      <li><span class="sec-label">공략</span></li>
+      <li><a href="#leon">레온 A 시나리오</a></li>
+      <li><a href="#claire">클레어 A 시나리오</a></li>
+      <li><a href="#2nd">2회차 (B 시나리오)</a></li>
+      <li><span class="sec-label">보스</span></li>
+      <li><a href="#bosses">보스 공략</a></li>
+      <li><span class="sec-label">아이템·무기</span></li>
+      <li><a href="#weapons">무기 목록</a></li>
+      <li><a href="#items">중요 아이템</a></li>
+      <li><a href="#puzzles">퍼즐 정답</a></li>
+      <li><span class="sec-label">엔딩</span></li>
+      <li><a href="#endings">엔딩 분기</a></li>
+      <li><span class="sec-label">캐릭터</span></li>
+      <li><a href="#characters">등장인물</a></li>
+    </ul>
+  </nav>
+  <main class="content">
+    <h2 id="overview">게임 소개</h2>
+    <p>1998년 발매된 바이오하자드 2의 완전 리메이크작. 오리지널의 서바이벌 공포 분위기를 유지하면서, 어깨너머 3인칭 시점과 현대적 조작감으로 재탄생했다. 레이디언트 엔진(RE Engine) 기반의 뛰어난 그래픽과 라쿤 경찰서의 정교한 재설계가 특징이다.</p>
+    <div class="img-box">📷 [이미지: 라쿤 경찰서 정문 전경 — 리메이크 RE Engine 그래픽]</div>
+
+    <h2 id="system">시스템 설명</h2>
+    <h3>인벤토리 & 아이템박스</h3>
+    <p>레온은 9칸, 클레어는 8칸 인벤토리(힙색 업그레이드 시 확장). 아이템박스는 어느 박스에 넣어도 다른 박스에서 꺼낼 수 있다. 파우치(힙색)로 인벤토리 칸 수를 늘릴 수 있다.</p>
+    <h3>Mr. X (타이런트)</h3>
+    <p>B1F 이후 경찰서 안을 지속적으로 배회한다. 발소리로 위치 파악 가능. 쫓기면 달려서 도망가고 특정 구역에 들어가면 따라오지 않는다. 섬광 수류탄으로 일시적으로 멈출 수 있다.</p>
+    <div class="warn">⚠ Mr. X는 죽지 않는다. 총격으로 잠시 쓰러뜨릴 수 있지만 곧 일어난다. 탄약 낭비 금지.</div>
+    <h3>나이프 내구도</h3>
+    <p>나이프는 내구도가 있어 사용하면 닳는다. 그래플 어택(그래브 상태에서 나이프)이나 피니셔에 사용 시 소모가 크다. 던질 수도 있다.</p>
+    <h3>좀비 특성</h3>
+    <p>좀비를 쓰러뜨려도 일정 확률로 크림슨 헤드화(크롤링 좀비)가 되지 않는다. 하지만 통로에 쓰러진 좀비는 일어날 수 있으므로 머리를 파괴하거나 불태워서 확실히 제거하자.</p>
+
+    <h2 id="leon">레온 A 시나리오 공략</h2>
+    <div class="route-card leon">
+      <h4>🔵 레온 S. 케네디 루트</h4>
+    </div>
+    <h3>가스 스테이션 ~ 라쿤시티</h3>
+    <ul class="steps">
+      <li>가스 스테이션에서 클레어를 만난 후 분리된다.</li>
+      <li>경찰차에서 <b>권총 (마토 9mm)</b> 획득.</li>
+      <li>라쿤 경찰서 정문으로 향한다.</li>
+    </ul>
+    <h3>라쿤 경찰서 (RPD) 1F</h3>
+    <ul class="steps">
+      <li>로비에서 <b>샷건 (W-870)</b> 찾기 — 동쪽 복도, 무기고 열쇠 필요.</li>
+      <li>2층 도서관에서 시계탑 퍼즐 해결.</li>
+      <li>작은 열쇠(하트·다이아·클럽·스페이드)로 각 잠긴 방 개방.</li>
+    </ul>
+    <div class="img-box">📷 [이미지: RPD 2층 도서관 전경 — 책장 퍼즐]</div>
+    <h3>하수도</h3>
+    <ul class="steps">
+      <li>G-성체(G1) 보스 처치.</li>
+      <li>하수도 관리실에서 <b>산성 라운드 발사기</b> 부품 획득.</li>
+      <li>Ada와 합류 후 플러그 퍼즐 해결.</li>
+    </ul>
+    <h3>NEST 연구소</h3>
+    <ul class="steps">
+      <li>Ada의 도움으로 NEST 침입.</li>
+      <li><b>플레임스로워 (화염방사기)</b> 레온 한정 입수.</li>
+      <li>G2·G3 보스 처치.</li>
+      <li>T바이러스·G바이러스 샘플 수집 후 탈출.</li>
+    </ul>
+
+    <h2 id="claire">클레어 A 시나리오 공략</h2>
+    <div class="route-card claire">
+      <h4>🌸 클레어 레드필드 루트</h4>
+    </div>
+    <h3>가스 스테이션 ~ RPD</h3>
+    <ul class="steps">
+      <li>레온과 동일한 오프닝 후 분리.</li>
+      <li>RPD 정문에서 <b>SLS 60 리볼버</b> 획득.</li>
+      <li>샤리 버킨 발견, 보호하며 진행.</li>
+    </ul>
+    <h3>라쿤 고아원</h3>
+    <ul class="steps">
+      <li>RPD 지하 통로를 통해 고아원 이동.</li>
+      <li>엔넥 (마더 리나 직전)보스 처치.</li>
+      <li>고아원 퍼즐로 탈출 루트 개방.</li>
+    </ul>
+    <h3>NEST 2</h3>
+    <ul class="steps">
+      <li><b>그레네이드 런처</b> 클레어 한정 입수.</li>
+      <li>G4 보스(버킨) 처치.</li>
+      <li>기차를 타고 샤리와 함께 탈출.</li>
+    </ul>
+
+    <h2 id="2nd">2회차 (B 시나리오)</h2>
+    <p>A 시나리오 클리어 후 반대 캐릭터로 B 시나리오 플레이 가능. 경찰서 순서가 일부 변경되고 아이템 배치가 다르다. 또한 슈퍼 타이런트가 등장한다.</p>
+    <div class="tip">💡 B 시나리오에서 스페셜 무기(레온: SMG/클레어: 스파크 샷 업그레이드)를 최대 활용하면 보스전이 수월해진다.</div>
+
+    <h2 id="bosses">보스 공략</h2>
+    <div class="boss">
+      <h4>G1 (윌리엄 버킨 1형태)</h4>
+      <p>하수도 입구. 어깨의 눈을 공격. 섬광 수류탄 → 어깨 집중 사격. 팔 공격 피하며 원거리 유지.</p>
+    </div>
+    <div class="boss">
+      <h4>G2 (버킨 2형태)</h4>
+      <p>상하수도 보스. 기중기 플랫폼에서 전투. 눈이 여러 개로 늘어난다. 가슴 중앙 눈 집중 공격. 크레인 기어를 사용해 피해주기.</p>
+    </div>
+    <div class="boss">
+      <h4>G3 (버킨 3형태)</h4>
+      <p>NEST 안. 거대 형태. 손에서 자손 G를 방출. 발사기로 자손 제거 후 본체 공격. 화염방사기(레온) 효과적.</p>
+    </div>
+    <div class="boss">
+      <h4>G4 (버킨 4형태) — 클레어 루트</h4>
+      <p>몸 전체가 무기화. 그레네이드 런처의 화염/산성 탄 적극 활용. 공격 직후 반격 기회가 생긴다.</p>
+    </div>
+    <div class="boss">
+      <h4>리사 트레버 (선택 조우)</h4>
+      <p>오리지널 REmake 요소가 일부 반영된 은신형 보스. 특정 퍼즐 구역에서 조우. 피해 무효 — 도망이 정답.</p>
+    </div>
+    <div class="boss">
+      <h4>슈퍼 타이런트 (B 시나리오 최종)</h4>
+      <p>기차 위 최종 보스. 특수 무기(SMG/스파크 샷 풀차지)로 집중 공격. 기차 탈출 타이머 진행 중이므로 빠르게 처치.</p>
+    </div>
+
+    <h2 id="weapons">무기 목록</h2>
+    <table>
+      <tr><th>무기</th><th>캐릭터</th><th>획득 위치</th><th>비고</th></tr>
+      <tr><td>마토 9mm (권총)</td><td>레온</td><td>경찰차</td><td>기본 권총, 전체 관통 부품 가능</td></tr>
+      <tr><td>SLS 60 (리볼버)</td><td>클레어</td><td>RPD 정문</td><td>고위력, 느린 연사</td></tr>
+      <tr><td>W-870 (샷건)</td><td>레온</td><td>무기고 (1F)</td><td>근거리 최강</td></tr>
+      <tr><td>그레네이드 런처</td><td>클레어</td><td>2F 무기고</td><td>화염/산성/섬광 탄 장전 가능</td></tr>
+      <tr><td>화염방사기</td><td>레온</td><td>NEST B1F</td><td>G3 보스 효과적</td></tr>
+      <tr><td>스파크 샷</td><td>클레어</td><td>NEST 2</td><td>전기 공격, 충전 가능</td></tr>
+      <tr><td>SMG (서브머신건)</td><td>레온 B</td><td>슈퍼 타이런트 직전</td><td>무제한 탄약, 보스 전용</td></tr>
+      <tr><td>게이일 버스터</td><td>클레어 B</td><td>슈퍼 타이런트 직전</td><td>강화 스파크샷, 무제한</td></tr>
+    </table>
+
+    <h2 id="items">중요 아이템</h2>
+    <table>
+      <tr><th>아이템</th><th>위치</th><th>용도</th></tr>
+      <tr><td>다이아몬드 열쇠</td><td>RPD 1F 서쪽 복도</td><td>특정 잠긴 방 개방</td></tr>
+      <tr><td>클럽 열쇠</td><td>수술실</td><td>의무실 구역 개방</td></tr>
+      <tr><td>스페이드 열쇠</td><td>지하</td><td>지하 구역 개방</td></tr>
+      <tr><td>하트 열쇠</td><td>3F 창고</td><td>창고 잠긴 방</td></tr>
+      <tr><td>레드·블루·그린 퓨즈</td><td>NEST 각 구역</td><td>전력 공급 퍼즐</td></tr>
+      <tr><td>G바이러스 샘플</td><td>NEST 실험실</td><td>스토리 진행용</td></tr>
+      <tr><td>힙색 (파우치)</td><td>RPD 2F 미술실</td><td>인벤토리 +2칸</td></tr>
+    </table>
+
+    <h2 id="puzzles">퍼즐 정답</h2>
+    <h3>RPD 1F 안전금고 (서쪽 복도)</h3>
+    <p>메모 힌트: 좌 → 우 → 좌 순서. <b>정답: 좌9 / 우3 / 좌7</b>. 확장 파우치(힙색) 획득.</p>
+    <h3>RPD 2F 안전금고 (수리실)</h3>
+    <p><b>정답: 좌2 / 우12 / 좌8</b>. 탄약 획득.</p>
+    <h3>시계탑 / 사자상 퍼즐</h3>
+    <p>도서관 2층: 책장을 밀어 사자상 세 개의 모양을 맞춘다. <b>세로: 물고기·뱀·사자 / 가로: 뱀·사자·유니콘 / 대각선: 사자·유니콘·뱀</b>.</p>
+    <h3>NEST 전력 공급 퍼즐</h3>
+    <p>레드·블루·그린 퓨즈를 패널에 맞게 삽입. 힌트 메모는 각 구역 벽에 붙어 있다.</p>
+
+    <h2 id="endings">엔딩 분기</h2>
+    <table>
+      <tr><th>시나리오</th><th>조건</th><th>결과</th></tr>
+      <tr><td>레온 A 노멀 엔딩</td><td>A 시나리오 클리어</td><td>Ada와 작별, 레온 탈출</td></tr>
+      <tr><td>클레어 A 노멀 엔딩</td><td>A 시나리오 클리어</td><td>샤리와 함께 기차 탈출</td></tr>
+      <tr><td>레온 B 트루 엔딩</td><td>B 시나리오 클리어</td><td>G5 버킨 처치 후 탈출 — 완전 결말</td></tr>
+      <tr><td>클레어 B 트루 엔딩</td><td>B 시나리오 클리어</td><td>클레어+레온+샤리 최종 탈출</td></tr>
+    </table>
+    <div class="tip">💡 두 캐릭터의 B 시나리오를 모두 클리어해야 진 엔딩(G5 버킨 포함 완전 결말)을 볼 수 있다.</div>
+
+    <h2 id="characters">등장인물</h2>
+    <table>
+      <tr><th>이름</th><th>역할</th><th>특이사항</th></tr>
+      <tr><td>레온 S. 케네디</td><td>주인공 (신입 경찰관)</td><td>RE2 오리지널 주인공, 이후 RE4 주인공으로</td></tr>
+      <tr><td>클레어 레드필드</td><td>주인공 (민간인)</td><td>크리스의 여동생, 이후 Code:Veronica로</td></tr>
+      <tr><td>Ada Wong</td><td>조력자 / 스파이</td><td>레온 루트 동반자, 정체 불명의 의뢰</td></tr>
+      <tr><td>샤리 버킨</td><td>클레어 루트 보호 대상</td><td>G바이러스 개발자 버킨의 딸</td></tr>
+      <tr><td>윌리엄 버킨</td><td>메인 빌런 / 보스 연속 등장</td><td>자신에게 G바이러스 주사 → 변이</td></tr>
+      <tr><td>브라이언 아이언스</td><td>라쿤시 경찰서장</td><td>앰브렐라에 매수된 부패 경찰서장</td></tr>
+      <tr><td>마빈 브라나 (경사)</td><td>부상당한 경찰관</td><td>레온·클레어에게 RPD 통과 방법 알려줌</td></tr>
+      <tr><td>Mr. X (타이런트)</td><td>추격자</td><td>앰브렐라가 파견한 T-00형 타이런트</td></tr>
+    </table>
+  </main>
+</div>
+</body>
+</html>

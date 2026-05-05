@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바이오하자드 빌리지 (2021) — 공략 가이드</title>
+<style>
+:root{--bg:#080808;--card:#111;--sec:#161616;--red:#cc0000;--red2:#ff3333;--red3:#ff6666;--text:#e2e2e2;--dim:#888;--brd:#222;--font:'Segoe UI','Noto Sans KR',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.7}
+a{color:var(--red2);text-decoration:none}a:hover{color:var(--red3)}
+.topbar{background:var(--card);border-bottom:1px solid var(--brd);padding:12px 20px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:100}
+.topbar a{color:var(--dim);font-size:0.85em}.topbar a:hover{color:var(--red2)}.topbar .sep{color:#333}.topbar .cur{color:#fff;font-weight:600}
+.hero-game{background:linear-gradient(160deg,#080010,#140025 50%,#050008);border-bottom:3px solid var(--red);padding:50px 20px 35px;text-align:center}
+.hero-game .yr{font-size:0.75em;letter-spacing:0.4em;color:var(--red);text-transform:uppercase;margin-bottom:10px}
+.hero-game h1{font-size:clamp(1.8em,4vw,2.8em);color:#fff;letter-spacing:0.06em;text-shadow:0 0 40px rgba(204,0,0,0.5);margin-bottom:8px}
+.hero-game .sub{color:var(--dim);font-size:0.9em}
+.hero-meta{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:18px}
+.meta{background:var(--card);border:1px solid var(--brd);padding:7px 14px;font-size:0.78em;color:var(--dim)}.meta span{color:var(--text)}
+.layout{display:grid;grid-template-columns:230px 1fr;max-width:1250px;margin:0 auto}
+@media(max-width:768px){.layout{grid-template-columns:1fr}.sidebar{display:none}}
+.sidebar{background:var(--card);border-right:1px solid var(--brd);padding:20px 0;position:sticky;top:49px;height:calc(100vh - 49px);overflow-y:auto}
+.sidebar h4{font-size:0.68em;letter-spacing:0.2em;color:var(--red);text-transform:uppercase;padding:14px 16px 6px}
+.sidebar a{display:block;padding:7px 16px;font-size:0.83em;color:var(--dim);border-left:3px solid transparent;transition:all 0.15s}
+.sidebar a:hover{color:var(--text);border-left-color:var(--red);background:rgba(204,0,0,0.04)}
+.content{padding:30px 28px 60px}
+.content h2{color:var(--red);font-size:1.25em;margin:40px 0 13px;padding-bottom:8px;border-bottom:1px solid var(--brd)}
+.content h3{color:var(--red3);font-size:1.02em;margin:22px 0 9px}
+.content h4{color:#ddd;margin:14px 0 7px}
+.content p{margin-bottom:11px;color:#ccc}.content ul{padding-left:22px;margin-bottom:11px;color:#ccc}.content li{margin-bottom:4px}
+table{width:100%;border-collapse:collapse;margin:13px 0;font-size:0.87em}
+th{background:var(--red);color:#fff;padding:9px 12px;text-align:left}td{padding:8px 12px;border-bottom:1px solid var(--brd);color:#bbb}tr:hover td{background:rgba(255,255,255,0.02)}
+.img-box{background:var(--sec);border:1px dashed #2a2a2a;padding:16px;text-align:center;color:#444;font-style:italic;font-size:0.83em;margin:12px 0;border-radius:3px}
+.boss{background:var(--sec);border-left:4px solid var(--red);padding:16px;margin:14px 0;border-radius:0 3px 3px 0}
+.boss h4{color:var(--red2);margin-bottom:8px}
+.ec{background:#100000;border:1px solid #2a0000;padding:14px 18px;border-radius:3px;margin:10px 0}
+.lord-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin:14px 0}
+.lord-card{background:var(--card);border:1px solid var(--brd);border-top:3px solid var(--red);padding:14px;border-radius:0 0 3px 3px}
+.lord-card h4{color:#fff;margin-bottom:6px;font-size:0.95em}
+.lord-card p{font-size:0.84em;color:#aaa;margin:0}
+.puzzle{background:var(--card);border-left:3px solid #333;padding:12px 16px;margin:8px 0;font-size:0.88em;color:#ccc}.puzzle b{color:var(--red2)}
+footer{text-align:center;padding:24px;color:#333;border-top:1px solid var(--brd);font-size:0.8em}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <a href="../../index.html">🏠 홈</a><span class="sep">›</span>
+  <a href="../../index.html">오리지널 시리즈</a><span class="sep">›</span>
+  <span class="cur">바이오하자드 빌리지 (2021)</span>
+</div>
+<div class="hero-game">
+  <div class="yr">Original Series · 2021</div>
+  <h1>BIOHAZARD VILLAGE</h1>
+  <div class="sub">バイオハザード ヴィレッジ / Resident Evil Village — 에단 윈터스 공략 가이드</div>
+  <div class="hero-meta">
+    <div class="meta">플랫폼 <span>PS4/5 · Xbox Series · PC</span></div>
+    <div class="meta">주인공 <span>에단 윈터스</span></div>
+    <div class="meta">배경 <span>동유럽 산간 마을</span></div>
+    <div class="meta">특징 <span>더 공작 상인 · 요리 시스템</span></div>
+  </div>
+</div>
+<div class="layout">
+<nav class="sidebar">
+  <h4>목차</h4>
+  <a href="#overview">1. 게임 개요</a>
+  <a href="#characters">2. 캐릭터 정보</a>
+  <a href="#endings">3. 엔딩 루트</a>
+  <a href="#walkthrough">4. 구역별 공략</a>
+  <a href="#puzzles">5. 퍼즐 & 보물</a>
+  <a href="#weapons">6. 무기 & 업그레이드</a>
+  <a href="#cooking">7. 요리 시스템</a>
+  <a href="#bosses">8. 보스 공략</a>
+</nav>
+<main class="content">
+
+<h2 id="overview">1. 게임 개요</h2>
+<p>RE7 이후 3년, 에단은 납치된 딸 <strong>로즈마리</strong>를 구하기 위해 동유럽 마을에 침입한다. 4대 귀족 구역을 순환하는 구조.</p>
+<table>
+  <tr><th>항목</th><th>내용</th></tr>
+  <tr><td>시점</td><td>1인칭 FPS (RE7 계승)</td></tr>
+  <tr><td>상인</td><td>더 공작 (Duke) — 무기 구매·업그레이드·판매·요리</td></tr>
+  <tr><td>구조</td><td>4대 귀족 구역 통과 → 마을 귀환 순환</td></tr>
+  <tr><td>DLC</td><td>Shadow of Rose (성인 로즈마리 시점) · Mercenaries</td></tr>
+</table>
+
+<h2 id="characters">2. 캐릭터 정보</h2>
+<h3>4대 귀족</h3>
+<div class="lord-grid">
+  <div class="lord-card"><h4>🏰 알시나 디미트레스쿠</h4><p>거대화·갈퀴 손. 딸 3명 거느림. 디미트레스쿠 성 지배자.</p></div>
+  <div class="lord-card"><h4>🪆 도나 베네비엔토</h4><p>인형 조종·환각 유발. 가장 공포스러운 구역. 무기 사용 불가.</p></div>
+  <div class="lord-card"><h4>🐟 살바토레 모로</h4><p>변이 어류형. 저수지 지배. 수중 구역 공략 필요.</p></div>
+  <div class="lord-card"><h4>⚙️ 카를 하이젠베르크</h4><p>자기장 조작·기계 개조. 대규모 전투 구역.</p></div>
+</div>
+<table>
+  <tr><th>이름</th><th>역할</th><th>비고</th></tr>
+  <tr><td><strong>미란다 어머니</strong></td><td>최종 보스, 마을 지배자</td><td>로즈마리를 에바의 그릇으로 사용</td></tr>
+  <tr><td><strong>더 공작 (Duke)</strong></td><td>상인</td><td>에단에게 물건 판매, 요리 제공</td></tr>
+  <tr><td><strong>크리스 레드필드</strong></td><td>BSAA → 비밀 부대</td><td>미란다 추격, 후반 합류</td></tr>
+</table>
+
+<h2 id="endings">3. 엔딩 루트</h2>
+<div class="ec">
+  <strong>단일 메인 엔딩 (분기 없음)</strong><br>
+  4대 귀족 구역 통과 → 로즈마리 신체 4부위 회수 → 복원<br>
+  <strong>에단의 희생</strong> — 균류 폭발로 마을 소각, 에단 사망<br>
+  로즈마리·미아가 크리스 도움으로 탈출<br>
+  포스트 크레딧: 수년 후 성인 로즈가 에단 무덤 방문
+</div>
+
+<h2 id="walkthrough">4. 구역별 공략</h2>
+<h3>마을 (Village)</h3>
+<div class="img-box">📷 [이미지: 빌리지 마을 전체 지도 — 4대 귀족 구역 분기점 표시]</div>
+<ul>
+  <li>라이칸 첫 습격 — 도주 우선, 민가에서 아이템 수집</li>
+  <li>마을 중심부 방어전 이벤트</li>
+  <li>황금 열쇠 3종으로 숨겨진 창고 개방 (보물 획득)</li>
+</ul>
+<h3>디미트레스쿠 성</h3>
+<div class="img-box">📷 [이미지: 디미트레스쿠 성 — 고딕 양식의 웅장한 성]</div>
+<ul>
+  <li>딸 3명 처치: 베니코바(냉동탄) → 다니엘라(소이탄) → 카사드라(폭발탄)</li>
+  <li>문장 조각 3개 수집 → 탑 입장</li>
+  <li>알시나 최종전: 드래곤 형태, 로켓 런처 이벤트</li>
+</ul>
+<h3>베네비엔토 저택</h3>
+<div class="img-box">📷 [이미지: 베네비엔토 저택 — 숲 속의 음산한 주택, 무기 없이 진행]</div>
+<ul>
+  <li><strong>무기 사용 불가</strong> — 탈출 어드벤처 스타일</li>
+  <li>인형 퍼즐 해결 (→ 퍼즐 섹션)</li>
+  <li>지하 거대 아기 추격 — 도망 전용, 전투 불가</li>
+</ul>
+<h3>저수지 (모로 구역)</h3>
+<ul>
+  <li>수문 퍼즐 3개 해결 → 발전소 활성화</li>
+  <li>모로가 수면 위 유인 → 집중 공격</li>
+</ul>
+<h3>하이젠베르크 공장</h3>
+<div class="img-box">📷 [이미지: 하이젠베르크 공장 — 증기와 기어로 가득한 거대 산업 시설]</div>
+<ul>
+  <li>공장 1~5층 수직 탐색, 사이보그 라이칸 다수</li>
+  <li>하이젠베르크와 협상 → 최종 전투</li>
+  <li>크리스가 이벤트로 대형 무기 지원</li>
+</ul>
+
+<h2 id="puzzles">5. 퍼즐 &amp; 보물</h2>
+<h3>베네비엔토 저택 인형 퍼즐</h3>
+<div class="img-box">📷 [이미지: 베네비엔토 인형 — 에탄 형상, 바늘 삽입 퍼즐]</div>
+<div class="puzzle">1. 인형 몸통에서 필름 꺼내기<br>2. 현상기에 필름 삽입 → 노래 힌트 획득<br>3. 음악 상자 바늘 세 번째 홈에 고정<br><b>정답: 눈 → 귀 → 입 순서로 핀 삽입</b><br>보상: 지하 통로 개방</div>
+<h3>디미트레스쿠 성 문장 퍼즐</h3>
+<table>
+  <tr><th>문장 조각</th><th>획득 위치</th></tr>
+  <tr><td>황금 문장</td><td>연회장 테이블</td></tr>
+  <tr><td>은빛 문장</td><td>와인 저장고 선반</td></tr>
+  <tr><td>붉은 문장</td><td>딸 베니코바 처치 후 드랍</td></tr>
+</table>
+<div class="puzzle"><b>3개를 성 1층 홀 받침대에 삽입</b> → 성 탑 입장 가능</div>
+<h3>저수지 수문 퍼즐</h3>
+<div class="puzzle">수문 A: 레버 반시계방향 3회전<br>수문 B: 시계방향 2회전<br><b>수문 C: 반시계방향 1회전 (수동)</b><br>보상: 저수지 수위 하강 → 발전소 접근</div>
+<h3>마을 황금 열쇠 위치</h3>
+<table>
+  <tr><th>열쇠</th><th>위치</th><th>개방 장소</th></tr>
+  <tr><td>말 머리 열쇠</td><td>마을 교회 뒤 헛간</td><td>마을 서쪽 문</td></tr>
+  <tr><td>돼지 열쇠</td><td>마을 동쪽 우물</td><td>마을 북쪽 창고</td></tr>
+  <tr><td>새 열쇠</td><td>저수지 귀환 후</td><td>마을 묘지</td></tr>
+</table>
+<h3>보물 위치 & 판매가</h3>
+<table>
+  <tr><th>보물</th><th>위치</th><th>판매가</th></tr>
+  <tr><td>루비 반지</td><td>성 연회장 촛대 뒤</td><td>12,000 레이</td></tr>
+  <tr><td>목걸이 빛나는 구슬 (조합)</td><td>마을 곳곳</td><td>조합 후 28,000 레이</td></tr>
+  <tr><td>크리스탈 두개골</td><td>라이칸 처치 드랍</td><td>4,000 레이</td></tr>
+  <tr><td>에메랄드</td><td>공장 지하</td><td>10,000 레이</td></tr>
+</table>
+
+<h2 id="weapons">6. 무기 &amp; 업그레이드</h2>
+<table>
+  <tr><th>무기</th><th>획득</th><th>탄창</th><th>데미지</th><th>특징</th></tr>
+  <tr><td>LEMI 핸드건</td><td>시작 지급</td><td>10</td><td>낮음</td><td>기본</td></tr>
+  <tr><td>M1851 Wolfsbane 마그넘</td><td>공장 챕터</td><td>6</td><td>매우 높음</td><td>단발 강력</td></tr>
+  <tr><td>M870 Wolfsbane 샷건</td><td>마을 지하</td><td>5</td><td>높음</td><td>기본 산탄</td></tr>
+  <tr><td>Dragoon 산탄총</td><td>공작 구매</td><td>8</td><td>높음</td><td>고연사</td></tr>
+  <tr><td>F2 Rifle</td><td>공작 구매</td><td>5</td><td>높음</td><td>기본 저격</td></tr>
+  <tr><td>WCX 돌격 소총</td><td>공장 이후 공작</td><td>20</td><td>중간</td><td>고연사</td></tr>
+</table>
+<h3>더 공작 업그레이드 항목</h3>
+<table>
+  <tr><th>항목</th><th>최대 단계</th><th>효과</th></tr>
+  <tr><td>데미지</td><td>5단계</td><td>공격력 최대 +150%</td></tr>
+  <tr><td>탄창</td><td>4단계</td><td>탄창 최대 2배</td></tr>
+  <tr><td>재장전 속도</td><td>3단계</td><td>재장전 시간 단축</td></tr>
+  <tr><td>조준 안정</td><td>3단계</td><td>반동 감소</td></tr>
+  <tr><td>맞춤형 (완전 업)</td><td>—</td><td>특수 익스클루시브 보너스</td></tr>
+</table>
+
+<h2 id="cooking">7. 요리 시스템</h2>
+<p>각 구역 동물을 사냥 → 더 공작에게 요리 의뢰 → 에단 능력치 영구 강화</p>
+<table>
+  <tr><th>재료</th><th>획득처</th><th>효과</th></tr>
+  <tr><td>Fat Fish (살찐 물고기)</td><td>마을 연못·저수지</td><td>체력 상한 증가</td></tr>
+  <tr><td>Poultry (닭)</td><td>마을 농장</td><td>이동 속도 증가</td></tr>
+  <tr><td>Juicy Game (사슴)</td><td>마을 외곽 숲</td><td>공격력 증가</td></tr>
+  <tr><td>Quality Meat (돼지)</td><td>저수지 근처</td><td>체력 자연 회복</td></tr>
+</table>
+
+<h2 id="bosses">8. 보스 공략 — 4대 귀족</h2>
+<div class="boss">
+  <h4>베니코바 (불꽃) / 다니엘라 (얼음) / 카사드라 (바람) — 디미트레스쿠의 딸</h4>
+  <ul>
+    <li>베니코바: <strong>냉동탄</strong>으로 둔화 → 샷건 집중</li>
+    <li>다니엘라: <strong>소이탄·화염</strong> 효과적</li>
+    <li>카사드라: <strong>폭발탄·수류탄</strong> 효과적</li>
+  </ul>
+</div>
+<div class="boss">
+  <h4>알시나 디미트레스쿠 — 성 꼭대기 탑 (드래곤 형태)</h4>
+  <div class="img-box">📷 [이미지: 알시나 최종 형태 — 거대한 드래곤으로 변신한 알시나]</div>
+  <ul>
+    <li>갈퀴 공격 회피 → 비늘 빈 부위(약점) 사격</li>
+    <li><strong>로켓 런처 이벤트</strong> 지급 → 직격 3발로 처치</li>
+  </ul>
+</div>
+<div class="boss">
+  <h4>도나 베네비엔토 + 인형 아니스</h4>
+  <ul>
+    <li>아니스 인형 먼저 집중 공격 (샷건 3~4발)</li>
+    <li>도나 나이프 공격 회피 후 반격</li>
+    <li>마그넘으로 마무리</li>
+  </ul>
+</div>
+<div class="boss">
+  <h4>살바토레 모로 — 어류형 변이</h4>
+  <ul>
+    <li>저수지 활성화 후 수면 위 유인</li>
+    <li>산성탄·폭발물 공격, 입 안 공격 시 추가 데미지</li>
+    <li>몸통 중앙 빛나는 약점 집중 사격</li>
+  </ul>
+</div>
+<div class="boss">
+  <h4>카를 하이젠베르크 — 거대 기계 갑옷</h4>
+  <div class="img-box">📷 [이미지: 하이젠베르크 — 자기장 해머를 든 거대한 기계 갑옷]</div>
+  <ul>
+    <li>자석 공격 회피 → 가슴 코어 노출 시 집중 사격</li>
+    <li>마그넘 Wolfsbane 5~7발</li>
+    <li>크리스가 이벤트로 대형 무기 마무리</li>
+  </ul>
+</div>
+<div class="boss">
+  <h4>미란다 어머니 — 최종 3단계</h4>
+  <div class="img-box">📷 [이미지: 미란다 어머니 최종 형태 — 균류와 날개로 변형된 마을의 신]</div>
+  <ul>
+    <li><strong>1단계</strong>: 인간 형태 — 마그넘으로 머리·가슴 집중</li>
+    <li><strong>2단계</strong>: 날개 변형 — 닷지 후 반격, 샷건+마그넘 병행</li>
+    <li><strong>3단계</strong>: 균류 거대 형태 — 코어 사격, 이벤트 발생 → 에단 최후 일격</li>
+  </ul>
+</div>
+
+</main></div>
+<footer><a href="../../index.html">← 메인으로 돌아가기</a> &nbsp;|&nbsp; BIOHAZARD 완전 공략 가이드</footer>
+</body></html>

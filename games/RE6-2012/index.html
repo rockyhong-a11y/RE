@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바이오하자드 6 (2012) — 공략 가이드</title>
+<style>
+:root{--bg:#080808;--card:#111;--sec:#161616;--red:#cc0000;--red2:#ff3333;--red3:#ff6666;--text:#e2e2e2;--dim:#888;--brd:#222;--font:'Segoe UI','Noto Sans KR',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.7}
+a{color:var(--red2);text-decoration:none}a:hover{color:var(--red3)}
+.topbar{background:var(--card);border-bottom:1px solid var(--brd);padding:12px 20px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:100}
+.topbar a{color:var(--dim);font-size:0.85em}.topbar a:hover{color:var(--red2)}.topbar .sep{color:#333}.topbar .cur{color:#fff;font-weight:600}
+.hero-game{background:linear-gradient(160deg,#050010,#0a0020 50%,#030008);border-bottom:3px solid var(--red);padding:50px 20px 35px;text-align:center}
+.hero-game .yr{font-size:0.75em;letter-spacing:0.4em;color:var(--red);text-transform:uppercase;margin-bottom:10px}
+.hero-game h1{font-size:clamp(1.8em,4vw,2.8em);color:#fff;letter-spacing:0.06em;text-shadow:0 0 40px rgba(204,0,0,0.5);margin-bottom:8px}
+.hero-game .sub{color:var(--dim);font-size:0.9em}
+.hero-meta{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:18px}
+.meta{background:var(--card);border:1px solid var(--brd);padding:7px 14px;font-size:0.78em;color:var(--dim)}.meta span{color:var(--text)}
+.layout{display:grid;grid-template-columns:230px 1fr;max-width:1250px;margin:0 auto}
+@media(max-width:768px){.layout{grid-template-columns:1fr}.sidebar{display:none}}
+.sidebar{background:var(--card);border-right:1px solid var(--brd);padding:20px 0;position:sticky;top:49px;height:calc(100vh - 49px);overflow-y:auto}
+.sidebar h4{font-size:0.68em;letter-spacing:0.2em;color:var(--red);text-transform:uppercase;padding:14px 16px 6px}
+.sidebar a{display:block;padding:7px 16px;font-size:0.83em;color:var(--dim);border-left:3px solid transparent;transition:all 0.15s}
+.sidebar a:hover{color:var(--text);border-left-color:var(--red);background:rgba(204,0,0,0.04)}
+.content{padding:30px 28px 60px}
+.content h2{color:var(--red);font-size:1.25em;margin:40px 0 13px;padding-bottom:8px;border-bottom:1px solid var(--brd)}
+.content h3{color:var(--red3);font-size:1.02em;margin:22px 0 9px}
+.content h4{color:#ddd;margin:14px 0 7px}
+.content p{margin-bottom:11px;color:#ccc}.content ul{padding-left:22px;margin-bottom:11px;color:#ccc}.content li{margin-bottom:4px}
+table{width:100%;border-collapse:collapse;margin:13px 0;font-size:0.87em}
+th{background:var(--red);color:#fff;padding:9px 12px;text-align:left}td{padding:8px 12px;border-bottom:1px solid var(--brd);color:#bbb}tr:hover td{background:rgba(255,255,255,0.02)}
+.img-box{background:var(--sec);border:1px dashed #2a2a2a;padding:16px;text-align:center;color:#444;font-style:italic;font-size:0.83em;margin:12px 0;border-radius:3px}
+.boss{background:var(--sec);border-left:4px solid var(--red);padding:16px;margin:14px 0;border-radius:0 3px 3px 0}
+.boss h4{color:var(--red2);margin-bottom:8px}
+.ec{background:#100000;border:1px solid #2a0000;padding:14px 18px;border-radius:3px;margin:10px 0}
+.camp-card{background:var(--card);border:1px solid var(--brd);border-top:3px solid var(--red);padding:16px;margin:10px 0;border-radius:0 0 3px 3px}
+.camp-card h4{color:#fff;margin-bottom:8px}
+.puzzle{background:var(--card);border-left:3px solid #333;padding:12px 16px;margin:8px 0;font-size:0.88em;color:#ccc}.puzzle b{color:var(--red2)}
+footer{text-align:center;padding:24px;color:#333;border-top:1px solid var(--brd);font-size:0.8em}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <a href="../../index.html">🏠 홈</a><span class="sep">›</span>
+  <a href="../../index.html">오리지널 시리즈</a><span class="sep">›</span>
+  <span class="cur">바이오하자드 6 (2012)</span>
+</div>
+<div class="hero-game">
+  <div class="yr">Original Series · 2012</div>
+  <h1>BIOHAZARD 6</h1>
+  <div class="sub">バイオハザード6 / Resident Evil 6 — 4개 캠페인 완전 공략</div>
+  <div class="hero-meta">
+    <div class="meta">플랫폼 <span>PS3 · Xbox 360 · PC</span></div>
+    <div class="meta">캠페인 <span>레온 · 크리스 · 제이크 · 에이다</span></div>
+    <div class="meta">바이러스 <span>C 바이러스 (J'avo)</span></div>
+    <div class="meta">배경 <span>미국·동유럽·중국</span></div>
+  </div>
+</div>
+<div class="layout">
+<nav class="sidebar">
+  <h4>목차</h4>
+  <a href="#overview">1. 게임 개요</a>
+  <a href="#characters">2. 캐릭터 정보</a>
+  <a href="#endings">3. 엔딩 루트</a>
+  <a href="#campaigns">4. 캠페인별 공략</a>
+  <a href="#puzzles">5. 퍼즐 & 스킬</a>
+  <a href="#weapons">6. 무기 성능</a>
+  <a href="#bosses">7. 보스 공략</a>
+</nav>
+<main class="content">
+
+<h2 id="overview">1. 게임 개요</h2>
+<p>4개의 독립 캠페인이 교차하는 대작. C 바이러스 테러가 세계 각지에서 동시 진행된다.</p>
+<table>
+  <tr><th>항목</th><th>내용</th></tr>
+  <tr><td>캠페인</td><td>레온·크리스·제이크·에이다 — 각자 독립 진행, 교차 크로스오버</td></tr>
+  <tr><td>스킬 시스템</td><td>포인트 소비로 능력 강화</td></tr>
+  <tr><td>이동 사격</td><td>전작보다 향상된 전투 기동성</td></tr>
+  <tr><td>진 엔딩</td><td>4 캠페인 전부 클리어 시 최종 크로스오버 씬 해금</td></tr>
+</table>
+
+<h2 id="characters">2. 캐릭터 정보</h2>
+<table>
+  <tr><th>이름</th><th>캠페인</th><th>역할</th><th>비고</th></tr>
+  <tr><td><strong>레온 S. 케네디</strong></td><td>레온</td><td>주인공</td><td>미국 정부 요원</td></tr>
+  <tr><td><strong>헬레나 하퍼</strong></td><td>레온 파트너</td><td>비밀 경호국</td><td>자매 감염으로 배신</td></tr>
+  <tr><td><strong>크리스 레드필드</strong></td><td>크리스</td><td>주인공</td><td>기억 상실 후 회복</td></tr>
+  <tr><td><strong>피어스 니벤스</strong></td><td>크리스 파트너</td><td>BSAA</td><td>최후에 희생</td></tr>
+  <tr><td><strong>제이크 뮬러</strong></td><td>제이크</td><td>주인공</td><td>웨스커의 아들, 자연 항체</td></tr>
+  <tr><td><strong>쉐리 버킨</strong></td><td>제이크 파트너</td><td>미국 정부</td><td>RE2의 쉐리 성장</td></tr>
+  <tr><td><strong>에이다 웡</strong></td><td>에이다</td><td>주인공</td><td>솔로 플레이, 클론 문제</td></tr>
+  <tr><td><strong>데릭 C. 시몬스</strong></td><td>레온 캠페인</td><td>최종 보스</td><td>NSA 국장, C 바이러스 개발</td></tr>
+  <tr><td><strong>카를라 라다메스</strong></td><td>크리스·에이다</td><td>보스</td><td>에이다의 클론, 네오 엄브렐러 수장</td></tr>
+  <tr><td><strong>우스타낙</strong></td><td>제이크 캠페인</td><td>보스</td><td>슈퍼 J'avo, 집요한 추격자</td></tr>
+</table>
+
+<h2 id="endings">3. 엔딩 루트</h2>
+<table>
+  <tr><th>캠페인</th><th>결말</th></tr>
+  <tr><td>레온</td><td>시몬스 처치, 란슈안 탈출</td></tr>
+  <tr><td>크리스</td><td>카를라 처치, 피어스 희생</td></tr>
+  <tr><td>제이크</td><td>우스타낙 처치, 제이크·쉐리 탈출</td></tr>
+  <tr><td>에이다</td><td>카를라 처치, C 바이러스 기원 해명</td></tr>
+</table>
+<div class="ec"><strong>진 엔딩</strong>: 4개 캠페인 전부 클리어 → 크로스오버 최종 씬 해금, 완전한 스토리 이해 가능</div>
+
+<h2 id="campaigns">4. 캠페인별 공략</h2>
+<div class="camp-card">
+  <h4>레온 캠페인 — 호러 분위기, 좀비 주적</h4>
+  <ul>
+    <li><strong>Chapter 1</strong>: 톨레도 대학 — 대통령 좀비화, 레온이 처치, 헬레나 합류</li>
+    <li><strong>Chapter 2</strong>: 교회 지하 — 헬레나 자매(데보나) 구출 시도, 지하 묘지</li>
+    <li><strong>Chapter 3~5</strong>: 중국 란슈안 — 좀비+J'avo 혼재, 시몬스 반복 조우, 기차 위 최종전</li>
+  </ul>
+</div>
+<div class="camp-card">
+  <h4>크리스 캠페인 — 밀리터리 액션, J'avo 주적</h4>
+  <ul>
+    <li><strong>Chapter 1</strong>: 에두니아 — 기억 상실 상태로 시작, 기억 회복</li>
+    <li><strong>Chapter 2~3</strong>: 중국 도심 J'avo 소탕</li>
+    <li><strong>Chapter 4~5</strong>: 항공모함 — 카를라 최종전, 피어스 희생</li>
+  </ul>
+</div>
+<div class="camp-card">
+  <h4>제이크 캠페인 — 추격 어드벤처</h4>
+  <ul>
+    <li><strong>Chapter 1</strong>: 에두니아 — 쉐리와 만남, 우스타낙 첫 등장·도주</li>
+    <li><strong>Chapter 2~3</strong>: 스키·오토바이 도주, 포획·탈출</li>
+    <li><strong>Chapter 4~5</strong>: 우스타낙 최종 처치 (공장 분쇄기 QTE)</li>
+  </ul>
+</div>
+<div class="camp-card">
+  <h4>에이다 캠페인 — 잠입 중심, 솔로 플레이</h4>
+  <ul>
+    <li>크로스보우 + 가젯 사용</li>
+    <li>레온·크리스·제이크 캠페인 이면 진행</li>
+    <li>카를라(자신의 클론) 계획 저지</li>
+  </ul>
+</div>
+
+<h2 id="puzzles">5. 퍼즐 &amp; 스킬</h2>
+<h3>교회 지하 문장 퍼즐 (레온 캠페인)</h3>
+<div class="puzzle">지하 제단 4면에 문장 조각 삽입<br><b>순서: 십자가 → 독수리 → 뱀 → 꽃</b><br>보상: 지하 깊은 구역 개방</div>
+<h3>연구소 코드 입력 (크리스 캠페인)</h3>
+<div class="puzzle">실험실 단말기 코드 입력 (주변 연구원 시체 ID 카드 참조)<br><b>정답: 7-7-4-9-2</b><br>보상: 카를라 연구소 핵심 구역 접근</div>
+<h3>스킬 시스템</h3>
+<table>
+  <tr><th>스킬</th><th>효과</th><th>포인트</th></tr>
+  <tr><td>Quick Shot</td><td>빠른 사격 데미지 증가</td><td>1,000</td></tr>
+  <tr><td>Firearm</td><td>핸드건 데미지 +50%</td><td>2,000</td></tr>
+  <tr><td>Physique</td><td>피격 데미지 감소</td><td>3,000</td></tr>
+  <tr><td>First Aid Spray</td><td>회복약 효과 상승</td><td>1,500</td></tr>
+  <tr><td>Item Drop +</td><td>아이템 드랍률 증가</td><td>2,500</td></tr>
+</table>
+
+<h2 id="weapons">6. 무기 성능</h2>
+<table>
+  <tr><th>캐릭터</th><th>무기</th><th>특징</th></tr>
+  <tr><td>레온</td><td>Matilda (3점사)</td><td>기본 핸드건</td></tr>
+  <tr><td>레온</td><td>Wing Shooter (이중 권총)</td><td>좌우 동시 사격</td></tr>
+  <tr><td>레온</td><td>Hydra (3발동 샷건)</td><td>광범위 산탄</td></tr>
+  <tr><td>크리스</td><td>Assault Rifle</td><td>기본 돌격 소총</td></tr>
+  <tr><td>크리스</td><td>Grenade Launcher</td><td>유탄 계열</td></tr>
+  <tr><td>제이크</td><td>Elephant Killer (리볼버)</td><td>고화력 단발</td></tr>
+  <tr><td>제이크</td><td>근접 콤보</td><td>맨손+킥 매우 강력</td></tr>
+  <tr><td>에이다</td><td>Crossbow + 가젯</td><td>조용한 처치</td></tr>
+</table>
+
+<h2 id="bosses">7. 보스 공략</h2>
+<div class="boss">
+  <h4>데릭 C. 시몬스 — 레온 캠페인 최종</h4>
+  <div class="img-box">📷 [이미지: 시몬스 — C 바이러스로 변이한 NSA 국장, 3가지 형태]</div>
+  <ul>
+    <li><strong>형태 1</strong>: 공룡형 — 금빛 약점 부위 공격 → QTE</li>
+    <li><strong>형태 2</strong>: 파리떼 — 불꽃 드럼통으로 집결 후 폭발</li>
+    <li><strong>형태 3</strong>: 인간형 재등장 → 기차 위 최종전, RPG·마그넘 집중</li>
+  </ul>
+</div>
+<div class="boss">
+  <h4>카를라 라다메스 — 크리스·에이다 캠페인</h4>
+  <ul>
+    <li>우로보로스 변이 후 화염 공격으로 촉수 제거 → 핵심 공격</li>
+    <li>에이다 캠페인: 카를라를 붕괴 건물로 유도</li>
+  </ul>
+</div>
+<div class="boss">
+  <h4>우스타낙 최종전 — 제이크 캠페인</h4>
+  <div class="img-box">📷 [이미지: 우스타낙 — 기계 팔을 가진 거대한 슈퍼 J'avo]</div>
+  <ul>
+    <li>공장 분쇄기 구역에서 최종 전투</li>
+    <li>크레인 조작 → 우스타낙을 분쇄기로 투입 (QTE)</li>
+  </ul>
+</div>
+<div class="boss">
+  <h4>하오스 — 크리스 캠페인 최종</h4>
+  <ul>
+    <li>거대한 C 바이러스 변이 괴물</li>
+    <li>피어스의 희생으로 우로보로스 약화 → 집중 사격</li>
+    <li>크리스가 로켓 런처로 마무리</li>
+  </ul>
+</div>
+
+</main></div>
+<footer><a href="../../index.html">← 메인으로 돌아가기</a> &nbsp;|&nbsp; BIOHAZARD 완전 공략 가이드</footer>
+</body></html>

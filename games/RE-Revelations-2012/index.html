@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바이오하자드 레벨레이션스 (2012) 공략</title>
+<style>
+:root{--bg:#080808;--card:#111;--sec:#161616;--red:#cc0000;--red2:#ff3333;--red3:#ff6666;--text:#e2e2e2;--dim:#888;--brd:#222;--font:'Segoe UI','Noto Sans KR',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.7}
+a{color:var(--red2);text-decoration:none}a:hover{color:var(--red3)}
+.topbar{background:#0d0d0d;border-bottom:1px solid var(--brd);padding:0 20px;height:49px;display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:100}
+.topbar a{color:var(--dim);font-size:13px}.topbar span{color:var(--brd)}
+.hero{background:linear-gradient(135deg,#00050a 0%,#0a1520 40%,#05080d 100%);border-bottom:2px solid var(--red);padding:36px 28px 28px}
+.hero h1{font-size:2rem;color:#fff;text-shadow:0 0 20px rgba(204,0,0,.6)}
+.hero h1 span{color:var(--red2)}
+.hero-meta{display:flex;gap:18px;margin-top:12px;flex-wrap:wrap}
+.badge{background:var(--sec);border:1px solid var(--brd);border-radius:4px;padding:4px 12px;font-size:12px;color:var(--dim)}
+.badge b{color:var(--text)}
+.layout{display:grid;grid-template-columns:230px 1fr;max-width:1250px;margin:0 auto}
+.sidebar{background:var(--card);border-right:1px solid var(--brd);position:sticky;top:49px;height:calc(100vh - 49px);overflow-y:auto}
+.sidebar ul{list-style:none;padding:14px 0}
+.sidebar li a{display:block;padding:7px 18px;color:var(--dim);font-size:13px;border-left:3px solid transparent;transition:.2s}
+.sidebar li a:hover,.sidebar li a.active{color:var(--red2);border-left-color:var(--red);background:rgba(204,0,0,.07)}
+.sidebar .sec-label{padding:12px 18px 4px;font-size:11px;color:#555;text-transform:uppercase;letter-spacing:.08em}
+.content{padding:32px 36px;max-width:900px}
+h2{color:var(--red2);font-size:1.3rem;border-bottom:1px solid var(--brd);padding-bottom:8px;margin:32px 0 16px}
+h2:first-child{margin-top:0}
+h3{color:var(--red3);font-size:1.05rem;margin:20px 0 10px}
+p{margin-bottom:12px;color:#ccc}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th{background:var(--red);color:#fff;padding:9px 12px;text-align:left}
+td{padding:8px 12px;border-bottom:1px solid var(--brd)}
+tr:hover td{background:rgba(255,255,255,.03)}
+.img-box{background:var(--sec);border:1px dashed #333;border-radius:6px;padding:24px;text-align:center;color:#555;margin:14px 0;font-size:13px}
+.tip{background:#0a1a0a;border-left:4px solid #2a7a2a;padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.warn{background:#1a0a0a;border-left:4px solid var(--red);padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.boss{background:var(--sec);border-left:4px solid var(--red);padding:16px;margin:14px 0;border-radius:0 6px 6px 0}
+.boss h4{color:var(--red2);margin-bottom:8px}
+ul.steps{margin-left:20px;margin-bottom:12px}
+ul.steps li{margin-bottom:5px;color:#ccc}
+.ep-card{background:var(--sec);border:1px solid var(--brd);border-radius:6px;padding:14px;margin:10px 0}
+.ep-card h4{color:var(--text);margin-bottom:6px}
+</style>
+</head>
+<body>
+<nav class="topbar">
+  <a href="../../index.html">🏠 홈</a><span>/</span>
+  <a href="../../index.html#spinoff">외전·스핀오프</a><span>/</span>
+  <span style="color:var(--text)">레벨레이션스 (2012)</span>
+</nav>
+<div class="hero">
+  <h1>바이오하자드 <span>레벨레이션스</span></h1>
+  <div class="hero-meta">
+    <span class="badge"><b>출시</b> 2012년 1월 (3DS) / 2013년 PC·콘솔</span>
+    <span class="badge"><b>플랫폼</b> 3DS·PS3·360·Wii U·PC</span>
+    <span class="badge"><b>시점</b> 3인칭 TPS</span>
+    <span class="badge"><b>난이도</b> ★★★☆☆</span>
+    <span class="badge"><b>클리어</b> 약 10~12시간</span>
+  </div>
+</div>
+<div class="layout">
+  <nav class="sidebar">
+    <ul>
+      <li><span class="sec-label">개요</span></li>
+      <li><a href="#overview">게임 소개</a></li>
+      <li><a href="#system">시스템 설명</a></li>
+      <li><span class="sec-label">에피소드 공략</span></li>
+      <li><a href="#ep1">Ep1: 유령선의 공포</a></li>
+      <li><a href="#ep2">Ep2: 과거와 현재</a></li>
+      <li><a href="#ep3">Ep3: 분수령</a></li>
+      <li><a href="#ep4">Ep4: 심해의 악몽</a></li>
+      <li><a href="#ep5">Ep5~12: 이후 에피소드</a></li>
+      <li><span class="sec-label">보스</span></li>
+      <li><a href="#bosses">보스 공략</a></li>
+      <li><span class="sec-label">아이템·무기</span></li>
+      <li><a href="#weapons">무기 목록</a></li>
+      <li><a href="#genesis">제네시스 스캐너</a></li>
+      <li><span class="sec-label">멀티플레이</span></li>
+      <li><a href="#raid">레이드 모드</a></li>
+      <li><span class="sec-label">엔딩</span></li>
+      <li><a href="#endings">엔딩 정보</a></li>
+      <li><span class="sec-label">캐릭터</span></li>
+      <li><a href="#characters">등장인물</a></li>
+    </ul>
+  </nav>
+  <main class="content">
+    <h2 id="overview">게임 소개</h2>
+    <p>바이오하자드 시리즈의 3DS 독점 외전으로 출발, 이후 HD 리마스터로 콘솔·PC에 발매. RE5와 RE6 사이의 시간대(2005년)를 배경으로, 지중해 유람선 퀸 제노비아 위에서 벌어지는 해양 서바이벌 호러. 질 발렌타인과 크리스 레드필드가 다시 파트너로 활약한다.</p>
+    <div class="img-box">📷 [이미지: 퀸 제노비아 유람선 외관 — 지중해 한가운데]</div>
+
+    <h2 id="system">시스템 설명</h2>
+    <h3>제네시스 스캐너</h3>
+    <p>환경 스캔 도구. 맵에서 숨겨진 아이템이나 기생충(플라가 이외)의 위치를 표시. 스캔율 100% 달성 시 회복 아이템 드롭. 각 구역마다 스캔 초기화.</p>
+    <h3>커스텀 파츠</h3>
+    <p>무기에 파츠를 장착해 강화. 드롭이나 탐색으로 획득. 파츠 슬롯 수는 무기에 따라 다름.</p>
+    <h3>병렬 내러티브</h3>
+    <p>에피소드별로 퀸 제노비아(현재)와 육상 파트(과거/현재)가 번갈아 전개된다.</p>
+
+    <h2 id="ep1">Ep1: 유령선의 공포</h2>
+    <div class="ep-card">
+      <h4>질 발렌타인 / 파커 루시아니</h4>
+    </div>
+    <ul class="steps">
+      <li>지중해에서 퀸 제노비아 승선.</li>
+      <li>아비쏘스(수중 변이체) 첫 조우.</li>
+      <li>제네시스 스캐너로 선실 내 숨겨진 아이템 수집.</li>
+      <li>기관실 배전반 퍼즐 해결.</li>
+    </ul>
+
+    <h2 id="ep2">Ep2: 과거와 현재</h2>
+    <div class="ep-card">
+      <h4>크리스 레드필드 / 제시카 쉐라우드 — 과거 플래시백</h4>
+    </div>
+    <ul class="steps">
+      <li>크리스와 제시카의 산악 기지 임무.</li>
+      <li>FBC 요원들과의 협력 and 적대 관계 전개.</li>
+      <li>현재 파트: 크리스가 질을 찾아 제노비아 탐색.</li>
+    </ul>
+
+    <h2 id="ep3">Ep3: 분수령</h2>
+    <ul class="steps">
+      <li>퀸 제노비아 엔진 구역 탐색.</li>
+      <li>아비쏘스 변종 — 갑각류형 등장.</li>
+    </ul>
+    <div class="boss">
+      <h4>레이첼 (변이한 FBC 요원)</h4>
+      <p>선실 복도 추격. 촉수 공격 회피 후 사격. 여러 번 재생되므로 집중 사격으로 처치.</p>
+    </div>
+
+    <h2 id="ep4">Ep4: 심해의 악몽</h2>
+    <ul class="steps">
+      <li>선박 하층부 — 물이 찬 구역 탐색.</li>
+      <li>질이 잠복한 크리스를 발견.</li>
+      <li>오즈웰 스펜서 연구 관련 정보 입수.</li>
+    </ul>
+    <div class="boss">
+      <h4>마조보(수중 거대 변이체)</h4>
+      <p>수중전. 터렛 포인트에서 속사. 수중 에어 버블에서 재장전.</p>
+    </div>
+
+    <h2 id="ep5">Ep5~12: 이후 에피소드</h2>
+    <p>에피소드 5~12에서는 퀸 제노비아 전체 구역을 탐색하며 FBC의 음모, 바이오테러 조직 베르타긴스의 계획, 유람선에 t-아비쏘스 바이러스를 살포한 배후를 밝혀낸다.</p>
+    <h3>주요 이벤트</h3>
+    <ul class="steps">
+      <li><b>Ep7</b>: 함교 구역 탐색, 클로드 비코에 조우.</li>
+      <li><b>Ep9</b>: 버스커드 상층 데크 전투.</li>
+      <li><b>Ep11</b>: 세테스 스키아리스 등장 — 중간 보스전.</li>
+      <li><b>Ep12</b>: 제노비아 탈출 및 최종 보스 처치.</li>
+    </ul>
+
+    <h2 id="bosses">보스 공략</h2>
+    <div class="boss">
+      <h4>레이첼 (변이 요원)</h4>
+      <p>촉수 공격 사이 빈틈 사격. 복도 구조 활용해 거리 유지.</p>
+    </div>
+    <div class="boss">
+      <h4>마조보</h4>
+      <p>수중 보스. 포탑 위치에서 집중 사격 → 잠수 시 회피 → 재부상 시 다시 사격 반복.</p>
+    </div>
+    <div class="boss">
+      <h4>세테스 스키아리스</h4>
+      <p>강화 아비쏘스 형태. 팔이 방패 역할. 발밑 공격으로 균형 무너뜨린 후 두부 집중 사격. 산탄총 효과적.</p>
+    </div>
+    <div class="boss">
+      <h4>최종 보스 (제시카 & 조직)</h4>
+      <p>배신이 밝혀지는 최종 전투. 고위력 무기 총동원. 원거리 저격으로 약점 공략.</p>
+    </div>
+
+    <h2 id="weapons">무기 목록</h2>
+    <table>
+      <tr><th>무기</th><th>종류</th><th>특징</th></tr>
+      <tr><td>Genesis (제네시스 스캐너)</td><td>도구</td><td>무기 아님, 탐색 스캐너</td></tr>
+      <tr><td>G18 핸드건</td><td>권총</td><td>기본 지급, 파츠 슬롯 2</td></tr>
+      <tr><td>MP5 (서브머신건)</td><td>SMG</td><td>연사형, 파츠 슬롯 3</td></tr>
+      <tr><td>M3 샷건</td><td>산탄총</td><td>근거리 강력, 아비쏘스 효과적</td></tr>
+      <tr><td>스나이퍼 라이플</td><td>저격</td><td>원거리 정밀 타격</td></tr>
+      <tr><td>GL 글로크 런처</td><td>발사기</td><td>폭발 탄, 비교적 희귀</td></tr>
+    </table>
+
+    <h2 id="genesis">제네시스 스캐너 활용법</h2>
+    <p>스캐너를 들고 이동 중 주변 객체를 스캔. 초록색 반응 = 일반 아이템, 빨간색 반응 = 적 탐지. 각 구역 스캔율 100%를 달성하면 회복 아이템(허브)이 드롭된다.</p>
+    <div class="tip">💡 새 구역 진입 즉시 스캐너를 켜고 모든 방 스캔 후 이동하는 루틴을 권장. 숨겨진 탄약과 아이템이 많다.</div>
+
+    <h2 id="raid">레이드 모드</h2>
+    <p>스토리와 별개인 2인 협력 온라인 모드. 스토리 맵을 재활용하여 보스 처치·점수 달성 미션. 캐릭터를 레벨업하고 더 좋은 무기 파츠를 획득할 수 있다.</p>
+
+    <h2 id="endings">엔딩 정보</h2>
+    <p>단일 엔딩. 질과 크리스가 퀸 제노비아에서 탈출하고 FBC 내부의 바이오테러 공모를 폭로한다. 배신자의 정체가 밝혀지며 이후 BSAA 활동의 근거가 마련된다.</p>
+
+    <h2 id="characters">등장인물</h2>
+    <table>
+      <tr><th>이름</th><th>역할</th><th>특이사항</th></tr>
+      <tr><td>질 발렌타인</td><td>주인공</td><td>BSAA 요원, RE:3 이후 회복 중</td></tr>
+      <tr><td>파커 루시아니</td><td>파트너 / 서브 주인공</td><td>FBC 출신 BSAA 요원</td></tr>
+      <tr><td>크리스 레드필드</td><td>주인공 (육상 파트)</td><td>BSAA 알파팀, 제시카와 임무</td></tr>
+      <tr><td>제시카 쉐라우드</td><td>크리스 파트너 / 배신자</td><td>FBC→BSAA 전향, 실제로는 내부 스파이</td></tr>
+      <tr><td>클로드 비코</td><td>FBC 지휘관</td><td>바이오테러 공모자</td></tr>
+    </table>
+  </main>
+</div>
+</body>
+</html>
