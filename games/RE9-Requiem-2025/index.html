@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바이오하자드 RE:퀴엠 (2025) 공략</title>
+<style>
+:root{--bg:#080808;--card:#111;--sec:#161616;--red:#cc0000;--red2:#ff3333;--red3:#ff6666;--text:#e2e2e2;--dim:#888;--brd:#222;--font:'Segoe UI','Noto Sans KR',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.7}
+a{color:var(--red2);text-decoration:none}a:hover{color:var(--red3)}
+.topbar{background:#0d0d0d;border-bottom:1px solid var(--brd);padding:0 20px;height:49px;display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:100}
+.topbar a{color:var(--dim);font-size:13px}.topbar span{color:var(--brd)}
+.hero{background:linear-gradient(135deg,#020008 0%,#0a0018 30%,#120010 70%,#080005 100%);border-bottom:2px solid var(--red);padding:36px 28px 28px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 40px,rgba(204,0,0,0.025) 40px,rgba(204,0,0,0.025) 41px)}
+.hero h1{font-size:2rem;color:#fff;text-shadow:0 0 24px rgba(204,0,0,.7),0 0 60px rgba(120,0,180,.3);position:relative}
+.hero h1 span{color:var(--red2)}
+.hero-meta{display:flex;gap:18px;margin-top:12px;flex-wrap:wrap;position:relative}
+.badge{background:var(--sec);border:1px solid var(--brd);border-radius:4px;padding:4px 12px;font-size:12px;color:var(--dim)}
+.badge b{color:var(--text)}
+.badge-new{background:#150020;border-color:#440066;color:#cc88ff}
+.layout{display:grid;grid-template-columns:230px 1fr;max-width:1250px;margin:0 auto}
+.sidebar{background:var(--card);border-right:1px solid var(--brd);position:sticky;top:49px;height:calc(100vh - 49px);overflow-y:auto}
+.sidebar ul{list-style:none;padding:14px 0}
+.sidebar li a{display:block;padding:7px 18px;color:var(--dim);font-size:13px;border-left:3px solid transparent;transition:.2s}
+.sidebar li a:hover,.sidebar li a.active{color:var(--red2);border-left-color:var(--red);background:rgba(204,0,0,.07)}
+.sidebar .sec-label{padding:12px 18px 4px;font-size:11px;color:#555;text-transform:uppercase;letter-spacing:.08em}
+.content{padding:32px 36px;max-width:900px}
+h2{color:var(--red2);font-size:1.3rem;border-bottom:1px solid var(--brd);padding-bottom:8px;margin:32px 0 16px}
+h2:first-child{margin-top:0}
+h3{color:var(--red3);font-size:1.05rem;margin:20px 0 10px}
+p{margin-bottom:12px;color:#ccc}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
+th{background:var(--red);color:#fff;padding:9px 12px;text-align:left}
+td{padding:8px 12px;border-bottom:1px solid var(--brd);vertical-align:top}
+tr:hover td{background:rgba(255,255,255,.03)}
+.img-box{background:var(--sec);border:1px dashed #333;border-radius:6px;padding:24px;text-align:center;color:#555;margin:14px 0;font-size:13px}
+.tip{background:#0a1a0a;border-left:4px solid #2a7a2a;padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.warn{background:#1a0a0a;border-left:4px solid var(--red);padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.info{background:#06080f;border-left:4px solid #4466cc;padding:14px 16px;margin:14px 0;border-radius:0 6px 6px 0}
+.boss{background:var(--sec);border-left:4px solid var(--red);padding:16px;margin:14px 0;border-radius:0 6px 6px 0}
+.boss h4{color:var(--red2);margin-bottom:8px}
+ul.steps{margin-left:20px;margin-bottom:12px}
+ul.steps li{margin-bottom:5px;color:#ccc}
+.new-badge{display:inline-block;background:#440066;color:#cc88ff;border:1px solid #660099;border-radius:3px;font-size:11px;padding:2px 7px;margin-left:8px;vertical-align:middle;letter-spacing:.04em}
+.system-card{background:var(--sec);border:1px solid var(--brd);border-radius:8px;padding:18px;margin:10px 0;border-top:3px solid #6633aa}
+.system-card h4{color:#cc88ff;margin-bottom:8px}
+.ch-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.ch-card{background:var(--sec);border:1px solid var(--brd);border-radius:8px;padding:14px}
+.ch-card.rose h4{color:#e0aaff}
+.ch-card.chris h4{color:#88ccff}
+</style>
+</head>
+<body>
+<nav class="topbar">
+  <a href="../../index.html">🏠 홈</a><span>/</span>
+  <a href="../../index.html#original">오리지널 시리즈</a><span>/</span>
+  <span style="color:var(--text)">RE:퀴엠 (2025)</span>
+</nav>
+<div class="hero">
+  <h1>바이오하자드 <span>RE:퀴엠</span></h1>
+  <div class="hero-meta">
+    <span class="badge badge-new"><b>최신작</b></span>
+    <span class="badge"><b>출시</b> 2025년</span>
+    <span class="badge"><b>플랫폼</b> PS5·Xbox Series X|S·PC</span>
+    <span class="badge"><b>시점</b> 3인칭 TPS</span>
+    <span class="badge"><b>주인공</b> 로즈마리 윈터스 / 크리스 레드필드</span>
+  </div>
+</div>
+<div class="layout">
+  <nav class="sidebar">
+    <ul>
+      <li><span class="sec-label">개요</span></li>
+      <li><a href="#overview">게임 소개</a></li>
+      <li><a href="#story-bg">스토리 배경</a></li>
+      <li><a href="#system">신규 시스템</a></li>
+      <li><span class="sec-label">주인공</span></li>
+      <li><a href="#characters-play">플레이어블 캐릭터</a></li>
+      <li><span class="sec-label">공략</span></li>
+      <li><a href="#ch1">챕터 1 — 각성</a></li>
+      <li><a href="#ch2">챕터 2 — 추적</a></li>
+      <li><a href="#ch3">챕터 3 — 심연</a></li>
+      <li><a href="#ch4">챕터 4 — 레퀴엠</a></li>
+      <li><span class="sec-label">보스</span></li>
+      <li><a href="#bosses">보스 공략</a></li>
+      <li><span class="sec-label">아이템·무기</span></li>
+      <li><a href="#weapons">무기 목록</a></li>
+      <li><a href="#abilities">로즈 능력</a></li>
+      <li><a href="#items">중요 아이템</a></li>
+      <li><span class="sec-label">엔딩</span></li>
+      <li><a href="#endings">엔딩 정보</a></li>
+      <li><span class="sec-label">캐릭터</span></li>
+      <li><a href="#characters">등장인물</a></li>
+    </ul>
+  </nav>
+  <main class="content">
+    <h2 id="overview">게임 소개</h2>
+    <div class="info">ℹ️ 바이오하자드 RE:퀴엠은 메인 넘버링 시리즈 9번째 작품입니다. RE8 빌리지의 직접적인 후속작으로, 성장한 로즈마리 윈터스를 주축으로 전개됩니다.</div>
+    <p>에탄 윈터스의 딸 로즈마리 윈터스가 성인이 된 시점의 이야기. RE8 빌리지 DLC <em>Shadows of Rose</em>에서 암시된 로즈의 케이던스 능력과 그 부작용을 중심으로, 새로운 바이오 위협에 맞서는 내용이다. 크리스 레드필드가 파트너로 재등장하며, 시리즈 역대 최고 수준의 RE Engine 그래픽을 구현했다.</p>
+    <div class="img-box">📷 [이미지: 바이오하자드 RE:퀴엠 키 아트 — 로즈마리와 크리스]</div>
+
+    <h2 id="story-bg">스토리 배경</h2>
+    <p>RE8 빌리지 엔딩으로부터 수년 후. 로즈마리 윈터스는 BSAA 특수부대 신입 요원으로 활동 중이다. 케이던스 균류 기생체의 잔재가 몸속에 남아 특수한 능력을 발휘하지만, 동시에 정체성 혼란과 사회적 고립을 겪는다. 미지의 조직이 로즈의 능력을 이용한 차세대 바이오 병기를 개발하려 한다는 정보가 입수되고, 크리스 레드필드가 로즈를 직접 이끌고 임무에 나선다.</p>
+    <div class="warn">⚠ RE8 빌리지 본편 및 DLC <em>Shadows of Rose</em> 플레이 완료 후 진행을 권장합니다. 스포일러가 포함되어 있습니다.</div>
+
+    <h2 id="system">신규 시스템</h2>
+    <div class="system-card">
+      <h4>🌸 로즈 케이던스 스킬 <span class="new-badge">NEW</span></h4>
+      <p>로즈는 케이던스 균류 능력으로 균류 감염체를 직접 제어하거나 폭발시킬 수 있다. 게이지가 소모되며, 특수 아이템으로 회복. 강화된 감염체나 보스의 약점을 노출시키는 데 핵심적으로 활용된다.</p>
+    </div>
+    <div class="system-card">
+      <h4>🤝 듀오 스위치 <span class="new-badge">NEW</span></h4>
+      <p>특정 구간에서 로즈↔크리스를 실시간으로 전환 가능. 크리스는 고화력·내구 전투 담당, 로즈는 케이던스 능력 및 잠입 담당. 각 캐릭터별 전용 퍼즐이 존재한다.</p>
+    </div>
+    <div class="system-card">
+      <h4>🔬 감염체 분석 <span class="new-badge">NEW</span></h4>
+      <p>로즈의 케이던스 감각으로 적의 약점 부위를 스캔할 수 있다. 약점 부위 스캔 완료 시 해당 부위 데미지 +30%. 제네시스 스캐너(Rev1)와 유사한 환경 탐지 기능도 포함.</p>
+    </div>
+    <div class="system-card">
+      <h4>🧩 오픈 구역 탐색</h4>
+      <p>일부 챕터에서 준오픈월드 형태의 구역 탐색 가능. 사이드 임무와 숨겨진 자료(로어)를 수집하면 추가 무기 부품 및 업그레이드 재료를 획득할 수 있다.</p>
+    </div>
+    <div class="tip">💡 RE Engine 최신 버전 적용으로 PS5 전용 햅틱 피드백 및 어댑티브 트리거 완전 지원. PC에서는 레이트레이싱·DLSS 3 지원.</div>
+
+    <h2 id="characters-play">플레이어블 캐릭터</h2>
+    <div class="ch-grid">
+      <div class="ch-card rose">
+        <h4>로즈마리 윈터스</h4>
+        <p>주인공. BSAA 신입 요원. 케이던스 능력으로 균류 감염체 제어·폭발. 잠입·정밀 사격 특화. 에탄의 딸로, 아버지의 희생을 가슴에 품고 싸운다.</p>
+      </div>
+      <div class="ch-card chris">
+        <h4>크리스 레드필드</h4>
+        <p>파트너 / 서브 주인공. BSAA 베테랑. 고화력 화기와 근접전 특화. RE8 이후의 죄책감과 로즈에 대한 부채의식을 안고 임무에 참여.</p>
+      </div>
+    </div>
+
+    <h2 id="ch1">챕터 1 — 각성</h2>
+    <h3>프롤로그 — 훈련 시설</h3>
+    <ul class="steps">
+      <li>로즈마리의 BSAA 훈련 시퀀스로 시작. 기본 조작 튜토리얼.</li>
+      <li>케이던스 스킬 첫 사용 가이드.</li>
+      <li>긴급 통보 — 동유럽 모처에서 미지의 균류 감염 사태 발생.</li>
+    </ul>
+    <h3>감염 발생 구역 도착</h3>
+    <ul class="steps">
+      <li>크리스와 합류. 마을 외곽 탐색.</li>
+      <li>첫 번째 변이체 조우 — 케이던스 감염 좀비 (일반 좀비보다 빠르고 균류 외장 보유).</li>
+      <li>케이던스 스킬로 균류 껍질 파괴 후 사격.</li>
+      <li>정보원 접선 — 적 조직의 거점 위치 확보.</li>
+    </ul>
+    <div class="img-box">📷 [이미지: 동유럽 마을 야경 — 균류에 뒤덮인 건물들]</div>
+
+    <h2 id="ch2">챕터 2 — 추적</h2>
+    <h3>지하 연구 시설</h3>
+    <ul class="steps">
+      <li>적 조직의 지하 실험 시설 침투. 잠입 가능 구간.</li>
+      <li>감염체 분석 스캔으로 실험 기록 수집.</li>
+      <li>크리스 단독 파트 — 폭파 구역 돌파.</li>
+    </ul>
+    <div class="boss">
+      <h4>변이 경비원 (중간 보스)</h4>
+      <p>케이던스 강화 변이체. 균류 외장이 방패 역할. 로즈 스킬로 외장 박리 → 약점 노출 → 집중 사격. 헤드샷 효율 높음.</p>
+    </div>
+    <h3>연구소 데이터 센터</h3>
+    <ul class="steps">
+      <li>핵심 데이터 복사. 해킹 미니 게임.</li>
+      <li>경보 발동 후 탈출 시퀀스.</li>
+      <li>보조 빌런 첫 등장 — 적 조직 간부.</li>
+    </ul>
+
+    <h2 id="ch3">챕터 3 — 심연</h2>
+    <h3>연구 도시</h3>
+    <ul class="steps">
+      <li>균류에 완전히 뒤덮인 폐도시 탐색.</li>
+      <li>준오픈 구역 — 사이드 임무 다수 배치.</li>
+      <li>레오노라 (조직 과학자) 포획 임무.</li>
+    </ul>
+    <div class="boss">
+      <h4>케이던스 거인 (대형 변이체)</h4>
+      <p>케이던스 균류로 여러 감염체가 합체된 거대 형태. 로즈 스킬로 접합부 약점 탐지 → 분리 공격. 분리된 소형 변이체를 빠르게 제거. 크리스의 중화기로 중앙 핵 공격.</p>
+    </div>
+    <h3>로즈의 과거 직면</h3>
+    <ul class="steps">
+      <li>레오노라에게서 에탄 윈터스의 마지막 실험 데이터를 입수.</li>
+      <li>로즈의 케이던스 능력이 빌런 계획의 핵심임을 알게 됨.</li>
+      <li>크리스가 과거 로즈에 대한 진실 고백.</li>
+    </ul>
+
+    <h2 id="ch4">챕터 4 — 레퀴엠</h2>
+    <h3>조직 본거지</h3>
+    <ul class="steps">
+      <li>적 조직 최종 거점 돌입.</li>
+      <li>로즈&크리스 동시 루트 전개 (각각 다른 경로로 진행).</li>
+      <li>최종 보스 전 — 로즈 케이던스 능력 풀 각성.</li>
+    </ul>
+    <div class="boss">
+      <h4>유니파이드 (최종 보스 1형태)</h4>
+      <p>조직 수장이 케이던스 바이러스를 자가 주사해 변이. 인간형 고속 이동. 로즈 스킬로 균류 외장 제거 후 크리스 화력 지원으로 공격. 패리·회피 병행.</p>
+    </div>
+    <div class="boss">
+      <h4>유니파이드 최종형 (오메가)</h4>
+      <p>완전 변이 거대 형태. 케이던스 코어(붉은 구체) 노출 시 집중 공격. 로즈 풀 각성 스킬로 코어 직접 공격. 크리스는 추가 발생 기생체 제거 담당. 최종 피니시는 로즈 단독 스킬 컷신.</p>
+    </div>
+    <div class="img-box">📷 [이미지: 최종 보스 오메가 형태 전투 아레나]</div>
+
+    <h2 id="bosses">보스 전체 목록</h2>
+    <table>
+      <tr><th>보스</th><th>챕터</th><th>공략 핵심</th></tr>
+      <tr><td>변이 경비원</td><td>Ch2</td><td>로즈 스킬 외장 박리 → 헤드샷</td></tr>
+      <tr><td>케이던스 거인</td><td>Ch3</td><td>약점 탐지 후 접합부 분리 공격</td></tr>
+      <tr><td>유니파이드 (인간형)</td><td>Ch4</td><td>외장 제거 후 크리스 화력 지원</td></tr>
+      <tr><td>유니파이드 오메가</td><td>Ch4 최종</td><td>케이던스 코어 집중, 로즈 풀 각성 피니시</td></tr>
+    </table>
+
+    <h2 id="weapons">무기 목록</h2>
+    <table>
+      <tr><th>무기</th><th>캐릭터</th><th>종류</th><th>특징</th></tr>
+      <tr><td>SYG-12 핸드건</td><td>로즈</td><td>권총</td><td>기본 지급. 정밀 조준 보정 내장.</td></tr>
+      <tr><td>케이던스 샷 (특수)</td><td>로즈</td><td>특수 사격</td><td>균류 에너지 탄. 스킬 게이지 소모. 약점 노출에 효과적.</td></tr>
+      <tr><td>볼트 라이플</td><td>로즈</td><td>저격</td><td>원거리 정밀, 관통탄 장착 가능.</td></tr>
+      <tr><td>RCF-50 어설트</td><td>크리스</td><td>돌격소총</td><td>크리스 기본 무기. 높은 연사력.</td></tr>
+      <tr><td>브레이커 (샷건)</td><td>크리스</td><td>산탄총</td><td>근거리 최강, 대형 변이체 외장 파괴에 유용.</td></tr>
+      <tr><td>GMG-5 유탄 발사기</td><td>크리스</td><td>발사기</td><td>광역 폭발, 거인형 보스 다리 공략.</td></tr>
+      <tr><td>에탄의 유품 (나이프)</td><td>로즈</td><td>나이프</td><td>스토리 아이템 겸 패리 가능 나이프. 케이던스 인챈트.</td></tr>
+    </table>
+
+    <h2 id="abilities">로즈 케이던스 능력</h2>
+    <table>
+      <tr><th>스킬명</th><th>효과</th><th>게이지 소모</th><th>비고</th></tr>
+      <tr><td>감염체 스캔</td><td>약점 부위 탐지, 데미지 +30%</td><td>소량</td><td>기본 보유</td></tr>
+      <tr><td>균류 박리</td><td>케이던스 외장 강제 제거</td><td>중간</td><td>Ch1 후반 해금</td></tr>
+      <tr><td>케이던스 폭발</td><td>주변 균류 감염체 광역 폭발</td><td>대량</td><td>Ch2 후반 해금</td></tr>
+      <tr><td>풀 각성 (오버드라이브)</td><td>전신 케이던스 강화, 전 능력 강화 + 무적</td><td>전량 소모</td><td>Ch4 최종전 전용</td></tr>
+    </table>
+
+    <h2 id="items">중요 아이템</h2>
+    <table>
+      <tr><th>아이템</th><th>위치</th><th>용도</th></tr>
+      <tr><td>에탄의 일지</td><td>Ch1 폐가</td><td>스토리·로어 아이템</td></tr>
+      <tr><td>케이던스 결정체</td><td>각 챕터 탐색</td><td>로즈 스킬 게이지 최대치 증가</td></tr>
+      <tr><td>BSAA 암호 카드</td><td>지하 연구 시설</td><td>잠긴 무기고 개방</td></tr>
+      <tr><td>레오노라 연구 노트</td><td>Ch3 실험실</td><td>스토리 진행 필수 아이템</td></tr>
+      <tr><td>합금 나이프 부품</td><td>사이드 임무 보상</td><td>에탄의 유품 나이프 강화</td></tr>
+    </table>
+
+    <h2 id="endings">엔딩 정보</h2>
+    <table>
+      <tr><th>엔딩</th><th>조건</th><th>결과</th></tr>
+      <tr><td>노멀 엔딩</td><td>최종 보스 처치</td><td>로즈·크리스 탈출. 케이던스 위협 봉인. 로즈가 아버지 에탄의 무덤을 방문하며 마무리.</td></tr>
+      <tr><td>트루 엔딩</td><td>전 챕터 사이드 임무 완료 + 레오노라 생존 루트</td><td>케이던스 바이러스 완전 해독. 로즈의 능력이 치유력으로 전환되는 희망적 결말. 크리스의 독백.</td></tr>
+    </table>
+    <div class="tip">💡 트루 엔딩 조건: 챕터 3에서 레오노라를 포획하지 않고 설득 루트 선택. 전 챕터 사이드 임무 달성률 80% 이상.</div>
+
+    <h2 id="characters">등장인물</h2>
+    <table>
+      <tr><th>이름</th><th>역할</th><th>특이사항</th></tr>
+      <tr><td>로즈마리 윈터스</td><td>주인공</td><td>에탄 윈터스의 딸. 케이던스 능력 보유. RE8 DLC에서 성장한 모습이 예고됨.</td></tr>
+      <tr><td>크리스 레드필드</td><td>파트너 / 서브 주인공</td><td>BSAA 베테랑, RE7·RE8에서도 활약. 로즈를 지키려는 죄의식.</td></tr>
+      <tr><td>레오노라 (박사)</td><td>조직 과학자 / 중립</td><td>케이던스 연구 전문가, 적 조직 내부 배신자 가능성.</td></tr>
+      <tr><td>유니파이드 (수장)</td><td>최종 빌런</td><td>케이던스 능력을 무기화하려는 조직 수장, 자가 실험으로 최종 변이.</td></tr>
+      <tr><td>에탄 윈터스 (회상)</td><td>회상·유산</td><td>로즈의 아버지. RE8 이후 사망. 게임 내 회상과 유품으로 등장.</td></tr>
+    </table>
+  </main>
+</div>
+</body>
+</html>
